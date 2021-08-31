@@ -27,4 +27,4 @@ The InteractML system is available as a code plugin for free on the [Unreal Mark
 
 
 ----
-🏠 [[Home]] | [[Introduction]] 👉 
+🏠 [[Home]] | [[Setup]] 👉 
