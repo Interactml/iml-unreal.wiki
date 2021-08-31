@@ -1,22 +1,22 @@
 # InteractML
 *Bringing Machine Learning to Unreal Engine*
 
-InteractML brings machine learning visual scripting to Unreal, empowering game creators to develop novel gameplay mechanics and control schemes without writing code. You can create ML models by joining Blueprint nodes together, feeding them from any game parameters, and then using the outputs to drive any in-game systems or effects you like.
+InteractML brings machine learning visual scripting to Unreal, empowering creators to develop novel gameplay mechanics, visual experiences, and control schemes without writing code. You can create machine learning models by joining Blueprint nodes together, feeding them from any available parameters, and then using the outputs to drive any in-engine systems or effects you like.
 
 # Contents
 
-1. [[Introduction]]
-1. Installation
-1. Machine Learning
-1. Blueprint Node Types
-1. Asset Types
-1. Recording Examples
-1. Training Models
-1. Running Models
-1. Model Types
-1. Training Set
-1. Labels
-1. Data
-1. Demo Project
-1. Blueprints
-1. Technical
+1. [[Introduction]] *- About the project, the plugin, and some typical use cases*
+1. [[Setup]] *- Getting set up, plugin installation, configuration, first steps*
+1. [[Machine Learning]] *- Brief info on the ML systems available with Interact ML and what they do*
+1. [[Blueprint Node Types]] *- Overview of the Blueprint nodes available and common features*
+1. [[Asset Types]] *- The model, training set, and label asset types and what they are for*
+1. [[Recording Examples]] *- How to record example data*
+1. [[Training Models]] *- How to train a model*
+1. [[Running Models]] *- How to run a model*
+1. [[Model Types]] *- Model specific behaviour and use*
+1. [[Training Set]] *- Training set specifics, including editing window*
+1. [[Labels]] *- Label and Label Table asset specifics and use*
+1. [[Data]] *- How and where the example and model data is stored and what you can do with it*
+1. [[Demo Project]] *- Information on all the demos available, what they show, and how they are set up*
+1. [[Blueprints]] *- Details of the demo blueprints, helpers, interaction, state, utility*
+1. [[Technical]] *- Some technical/implementation details, diagrams, and designs*
