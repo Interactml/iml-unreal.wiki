@@ -14,7 +14,7 @@ We provide a number of ready-made examples using different input devices, rangin
 
 # Applications
 
-The InteractML blueprint nodes allow recording of input parameters and association with expected output value
+The InteractML blueprint nodes allow recording of input parameters and which expected output values they go with, teaching a machine learning system to associate the inputs with the expected outputs, and then running the system to turn input parameters it recognises from training into outputs that can be used to control all sorts of things.
 
 # The Plugin
 
@@ -24,3 +24,7 @@ The InteractML system is available as a code plugin for free on the [Unreal Mark
 
 * Licensed under the [MIT License](https://github.com/Interactml/iml-ue4/blob/master/LICENSE).
 * Source code is available in the [InteractML GitHub repo](https://github.com/Interactml/iml-ue4).
+
+
+----
+🏠 [[Home]] | [[Introduction]] 👉 
