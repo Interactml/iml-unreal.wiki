@@ -1,4 +1,4 @@
-![Hello](/images/titles/InteractML_Title.png)
+[[images/titles/InteractML_Title.png]]
 
 >*Extended Reality Design Tools : Bringing Machine Learning to Unreal Engine*
 
