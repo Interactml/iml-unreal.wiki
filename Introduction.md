@@ -1,8 +1,8 @@
-#Machine Learning
+# Machine Learning
 
 Interactive machine learning (IML) is a subfield of artificial intelligence (AI) research where users, generally non-experts, can quickly create and test ML models. These models can learn input/outputs from real-time data through human/computer examples (e.g. when the user moves his arms up-down the character swims upwards).
 
-#Create New Interfaces
+# Create New Interfaces
 
 Joysticks for videogames? Really? We can do more for our players. Using the power of Interactive Machine Learning, InteractML lets you control what interfaces you use as inputs and what the gestures look and feel like in your game. Let players tell you how they want to play. Set your game's interface free.
 
