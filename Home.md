@@ -1,6 +1,6 @@
-[[images/titles/InteractML_Title.png]]
+![Hello](/images/titles/InteractML_Title.png)
 
->Extended Reality Design Tools - Bringing Machine Learning to Unreal Engine
+>*Extended Reality Design Tools : Bringing Machine Learning to Unreal Engine*
 
 InteractML brings machine learning visual scripting to Unreal, empowering creators to develop novel gameplay mechanics, visual experiences, and control schemes without writing code. You can create machine learning models by joining Blueprint nodes together, feeding them from any available parameters, and then using the outputs to drive any in-engine systems or effects you like.
 
