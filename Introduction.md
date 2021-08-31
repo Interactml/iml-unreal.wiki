@@ -22,7 +22,7 @@ The InteractML system is available as a code plugin for free on the [Unreal Mark
 
 # The Team
 
-The team that brings you InteractML for Unreal is comprised of:
+The team behind InteractML for Unreal:
 
 * Creative Director: [Phoenix Perry](https://twitter.com/phoenixperry)
 * Senior Software Developer: [Sam Swain](https://twitter.com/ga5p0d3)
