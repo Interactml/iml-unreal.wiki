@@ -1,6 +1,6 @@
 # About
 
-**TODO:** "InteractML came out of research into interactive machine learning tools at the University of Arts London." *mention: Wekinator, the Unity version, RapidLib, the University, grants, the team behind it*
+🔨**TODO:** Blurb needed, e.g. "InteractML came out of research into interactive machine learning tools at the University of Arts London." *but also needs to mention: Wekinator, the Unity version, RapidLib, the University, grants, the team behind it*
 
 # Machine Learning
 
