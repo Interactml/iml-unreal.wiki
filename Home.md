@@ -20,8 +20,3 @@ InteractML brings machine learning visual scripting to Unreal, empowering game c
 1. Demo Project
 1. Blueprints
 1. Technical
-
-# License
-
-* Licensed under the [MIT License](https://github.com/Interactml/iml-ue4/blob/master/LICENSE).
-* Source code is available in the [InteractML GitHub repo](https://github.com/Interactml/iml-ue4).
