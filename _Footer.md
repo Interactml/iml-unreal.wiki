@@ -1,1 +1,1 @@
-[[images/titles/InteractML_Title_11px.png]] | *Machine Learning Plugin for Unreal Engine* | [download here](https://www.unrealengine.com/marketplace/en-US/assets?count=20&keywords=machine%20learning) | [source-code here](https://github.com/Interactml/iml-ue4) |
+[[images/titles/InteractML_TitleTiny.png]] &nbsp; 🏷️*Machine Learning Plugin for Unreal Engine* &nbsp; 🔗[download](https://www.unrealengine.com/marketplace/en-US/assets?count=20&keywords=machine%20learning) &nbsp; 🔗[source](https://github.com/Interactml/iml-ue4)
