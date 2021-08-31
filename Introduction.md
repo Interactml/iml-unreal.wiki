@@ -1,6 +1,6 @@
 # About
 
-**TODO:** "InteractML came out of research into interactive machine learning tools at the University of Arts London." *mention: Wekinator, the Unity version, RapidLib, the team behind it*
+**TODO:** "InteractML came out of research into interactive machine learning tools at the University of Arts London." *mention: Wekinator, the Unity version, RapidLib, the University, grants, the team behind it*
 
 # Machine Learning
 
@@ -14,13 +14,27 @@ We provide a number of ready-made examples using different input devices, rangin
 
 # Applications
 
-The InteractML blueprint nodes allow recording of input parameters and association with expected output value
+The InteractML blueprint nodes allow recording of input parameters and which expected output values they go with, teaching a machine learning system to associate the inputs with the expected outputs, and then running the system to turn input parameters it recognises from training into outputs that can be used to control all sorts of things.
 
 # The Plugin
 
 The InteractML system is available as a code plugin for free on the [Unreal Marketplace](https://www.unrealengine.com/marketplace/en-US/assets?count=20&keywords=machine%20learning). Add it to your project using the Epic Games Launcher as you would for any other plugin.
 
+# The Team
+
+The team that brings you InteractML for Unreal is comprised of:
+
+* Creative Director: [Phoenix Perry](https://twitter.com/phoenixperry)
+* Senior Software Developer: [Sam Swain](https://twitter.com/ga5p0d3)
+* Machine Learning Lead: [Rebecca Fiebrink](https://twitter.com/RebeccaFiebrink)
+* Artist in residence: [Gibson Martelli](https://twitter.com/gibsonmartelli)
+* RapidLib Machine Learning Library Developer: [Michael Zbyszynski](https://www.gold.ac.uk/computing/people/zbyszynski-michael/)
+
 # License
 
 * Licensed under the [MIT License](https://github.com/Interactml/iml-ue4/blob/master/LICENSE).
 * Source code is available in the [InteractML GitHub repo](https://github.com/Interactml/iml-ue4).
+
+
+----
+🏠 [[Home]] | [[Setup]] 👉 
