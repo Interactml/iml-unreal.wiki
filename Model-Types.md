@@ -3,9 +3,9 @@
 There are three types of model available in InteractML (described in more detail further down the page) these are:
 
 <table><tr>
-<td><center><img src="/Interactml/iml-ue4/wiki/images/icons/ClassificationIcon_128.png" alt="Classification Model Icon"/><br><strong>Classification</strong></center></td>
-<td><center><img src="/Interactml/iml-ue4/wiki/images/icons/RegressionIcon_128.png" alt="Regression Model Icon"/><br><strong>Regression</strong></center></td>
-<td><center><img src="/Interactml/iml-ue4/wiki/images/icons/DTWIcon_128.png" alt="Dynamic Timewarp Model Icon"/><br><strong>Dynamic Timewarp</strong></center></td>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/ClassificationIcon_128.png" alt="Classification Model Icon"/><br><strong>Classification</strong></td>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/RegressionIcon_128.png" alt="Regression Model Icon"/><br><strong>Regression</strong></td>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/DTWIcon_128.png" alt="Dynamic Timewarp Model Icon"/><br><strong>Dynamic Timewarp</strong></td>
 </tr>
 </table>
 
