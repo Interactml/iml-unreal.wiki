@@ -1,5 +1,5 @@
 # Unreal Assets
-
+ 
 Unreal Engine has many asset types to build experiences and games with such as meshes, textures, sounds, music, animations, etc. These are objects that the application can call upon (loaded into memory) when needed to build and run the world the user experiences. InteractML has it's own custom asset types to help manage the training examples and model state used by running models. These are as follows, with more detail below.
 
 <table><tr>
