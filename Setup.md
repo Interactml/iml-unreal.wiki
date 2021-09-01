@@ -4,6 +4,8 @@ The InteractML Plugin is available for free on the [Unreal Marketplace](https://
 
 # Project
 
+>🔨TODO: Properly verify and flesh out this list
+
 1. Configure the plugin
 2. Set up your scene
 3. Add the machine learning nodes
