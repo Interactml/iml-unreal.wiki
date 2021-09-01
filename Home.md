@@ -11,6 +11,7 @@ InteractML brings machine learning visual scripting to Unreal, empowering creato
 1. [[Machine Learning]] *- Brief info on the ML systems available with Interact ML and what they do*
 1. [[Blueprint Node Types]] *- Overview of the Blueprint nodes available and common features*
 1. [[Asset Types]] *- The model, training set, and label asset types and what they are for*
+1. [[Collecting Parameters]] *- How to source and gather together parameters for input*
 1. [[Recording Examples]] *- How to record example data*
 1. [[Training Models]] *- How to train a model*
 1. [[Running Models]] *- How to run a model*
