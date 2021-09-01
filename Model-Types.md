@@ -2,9 +2,9 @@
 
 There are three types of model available in InteractML, these are:
 
-* [[images/icons/ClassificationIcon_24.png]] Classification
-* [[images/icons/RegressionIcon_24.png]] Regression
-* [[images/icons/DTWIcon_24.png]] Dynamic Timewarp
+- [[images/icons/ClassificationIcon_24.png]] Classification  
+- [[images/icons/RegressionIcon_24.png]] Regression  
+- [[images/icons/DTWIcon_24.png]] Dynamic Timewarp  
 
 These are described in detail further down the page.
 
