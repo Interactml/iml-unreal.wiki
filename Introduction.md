@@ -16,6 +16,12 @@ We provide a number of ready-made examples using different input devices, rangin
 
 >Find out more on the [[Demo Project]] page 👉
 
+# Applications
+
+A machine learning system like this can be used for; spotting situations a player is in (irregular trigger volumes), fuzzy evaluation of game state (is the player struggling?), gesture recognition (mouse/pen driven spell casting), general player facing direction (in VR), performative triggers (motion captured dancer movement), and many more yet to be dreamed of.
+
+>Find out more on the [[Demo Project]] page 👉
+
 # The Principals
 
 The InteractML blueprint nodes allow recording of input parameters and which expected output values they go with, teaching a machine learning system to associate the inputs with the expected outputs, and then running the system to turn input parameters it recognises from training into outputs that can be used to control all sorts of things.
@@ -29,12 +35,6 @@ The inputs parameters can be from any source such as player position, mouse poin
 The output(s) can be a simple number or index used to correlate with the input parameters, or a more complex set of values all associated together. For some models these outputs are discrete and only a given set of values is valid, for some though interpolation is performed and the output is a blend of the available output values.
 
 >Find out more on the [[Labels]] page 👉
-
-# Applications
-
-A machine learning system like this can be used for; spotting situations a player is in (irregular trigger volumes), fuzzy evaluation of game state (is the player struggling?), gesture recognition (mouse/pen driven spell casting), general player facing direction (in VR), performative triggers (motion captured dancer movement), and many more yet to be dreamed of.
-
->Find out more on the [[Demo Project]] page 👉
 
 # The Plugin
 
