@@ -1,12 +1,13 @@
 # Models
 
-There are three types of model available in InteractML, these are:
+There are three types of model available in InteractML (described in more detail further down the page) these are:
 
-- [[images/icons/ClassificationIcon_24.png]] Classification  
-- [[images/icons/RegressionIcon_24.png]] Regression  
-- [[images/icons/DTWIcon_24.png]] Dynamic Timewarp  
-
-These are described in detail further down the page.
+<table><tr>
+<td><center><img src="/Interactml/iml-ue4/wiki/images/icons/ClassificationIcon_128.png" alt="Classification Model Icon"/><br><strong>Classification</strong></center></td>
+<td><center><img src="/Interactml/iml-ue4/wiki/images/icons/RegressionIcon_128.png" alt="Regression Model Icon"/><br><strong>Regression</strong></center></td>
+<td><center><img src="/Interactml/iml-ue4/wiki/images/icons/DTWIcon_128.png" alt="Dynamic Timewarp Model Icon"/><br><strong>Dynamic Timewarp</strong></center></td>
+</tr>
+</table>
 
 Each model operates in a slightly different way and produces slightly different outputs. It is up to you to decide the best fit for the task you have in mind.  The options are: Sampling Mode (single or series) and Output Generation (discrete or continuous).
 
