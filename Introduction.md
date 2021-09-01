@@ -53,7 +53,7 @@ The team behind InteractML for Unreal:
 * Creative Director: [Phoenix Perry](https://twitter.com/phoenixperry)
 * Senior Software Developer: [Sam Swain](https://twitter.com/ga5p0d3)
 * Machine Learning Lead: [Rebecca Fiebrink](https://twitter.com/RebeccaFiebrink)
-* Artist in residence: [Gibson Martelli](https://twitter.com/gibsonmartelli)
+* Artist in residence: [Bruno Martelli](https://twitter.com/gibsonmartelli)
 * RapidLib Machine Learning Library Developer: [Michael Zbyszynski](https://www.gold.ac.uk/computing/people/zbyszynski-michael/)
 
 # License
