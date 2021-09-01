@@ -12,13 +12,23 @@ Joysticks for videogames? Really? We can do more for our players. Using the powe
 
 We provide a number of ready-made examples using different input devices, ranging from mouse, keyboard, and game controllers, to modern VR systems with motion tracking. You can also pipe values from your own custom devices such as an [Arduino](https://github.com/RVillani/UE4Duino) if you wish to. Anything you can send to Unreal or read from outside the engine can be used in InteractML!
 
-# Applications
+# The Principals
 
 The InteractML blueprint nodes allow recording of input parameters and which expected output values they go with, teaching a machine learning system to associate the inputs with the expected outputs, and then running the system to turn input parameters it recognises from training into outputs that can be used to control all sorts of things.
 
+The inputs parameters can be from any source such as player position, mouse pointer, VR controller position/orientation, values calculated from sources such as audio or video, or any combination of them collected together. Anything that can later be read and matched by the ML system against the trained examples.  For some models these are single snapshots at a point in time, for some a series of snapshots taken over a period of time.
+
+The output(s) can be a simple number or index used to correlate with the input parameters, or a more complex set of values all associated together. For some models these outputs are discrete and only a given set of values is valid, for some though interpolation is performed and the output is a blend of the available output values.
+
+# Applications
+
+A machine learning system like this can be used for; spotting situations a player is in (irregular trigger volumes), fuzzy evaluation of game state (is the player struggling?), gesture recognition (mouse/pen driven spell casting), general player facing direction (in VR), performative triggers (motion captured dancer movement), and many more yet to be dreamed of.
+
 # The Plugin
 
-The InteractML system is available as a code plugin for free on the [Unreal Marketplace](https://www.unrealengine.com/marketplace/en-US/assets?count=20&keywords=machine%20learning). Add it to your project using the Epic Games Launcher as you would for any other plugin.
+The InteractML system is a code plugin that fully integrates into the Unreal Engine game development system. It adds custom asset types for models and training data, custom Blueprint nodes for recording data, and training/running models, and custom views on some of the data.
+
+It is available free on the [Unreal Marketplace](https://www.unrealengine.com/marketplace/en-US/assets?count=20&keywords=machine%20learning). Add it to your project using the Epic Games Launcher as you would for any other plugin.
 
 # The Team
 
