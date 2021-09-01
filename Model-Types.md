@@ -119,8 +119,9 @@ Run time is largely affected by the length of the input series (i.e. number of s
 **Uses** :
 
 * What letter did the user write?
-* What gesture did the players arm make?
+* What magic spell did the players just cast?
 * What sound did I just hear?
+* Is the player clapping?
 
 
 ----
