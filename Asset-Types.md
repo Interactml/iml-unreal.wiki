@@ -2,17 +2,17 @@
 
 Unreal Engine has many asset types to build experiences and games with such as meshes, textures, sounds, music, animations, etc. These are objects that the application can call upon (loaded into memory) when needed to build and run the world the user experiences. InteractML has it's own custom asset types to help manage the training examples and model state used by running models. These are as follows, with more detail below.
 
-<img src="http://placekitten.com/200/300"/>
-
-![test](http://placekitten.com/200/300)
-
-- ![Classification Model](/images/icons/InteractMLClassification_128.png)**Classification Model** - *A trained classification algorithm*
-
-- [[images/icons/InteractMLRegression_128.png]]**Regression Model** - *A trained regression algorithm*
-- **Dynamic Timewarp Model** - *A trained dynamic timewarp algorithm*
-- **Training Set** - *Examples a specific model was trained with*
-- **Label** - *Definition of a composite Label, the type of an Expected Output or Output*
-- **Label Table** - *List of Expected Output labels each with explicit values assigned*
+<table><tr>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLClassification_128.png" alt="Classification Model Asset Icon"/><br><strong>Classification</strong><br><em>A trained classification algorithm</em></td>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLRegression_128.png" alt="Regression Model Asset Icon"/><br><strong>Regression</strong><br><em>A trained regression algorithm</em></td>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLDynamicTimewarp_128.png" alt="Dynamic Timewarp Model Asset Icon"/><br><strong>Dynamic Timewarp</strong><br><em>A trained dynamic timewarp algorithm</em></td>
+</tr>
+<tr/>
+<tr>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLTrainingSet_128.png" alt="Training Set Asset Icon"/><br><strong>Training Set</strong><br><em>Examples a specific model was trained with</em></td>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLLabel_128.png" alt="Label Asset Icon"/><br><strong>Label</strong><br><em>Definition of a composite Label,<br>the type of an Expected Output or Output</em></td>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLLabelTable_128.png" alt="Lable Table Asset Icon"/><br><strong>Label Table</strong><br><em>List of Expected Output labels<br>each with explicit values assigned</em></td>
+</tr></table>
 
 # Model Assets
 
