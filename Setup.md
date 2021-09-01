@@ -4,7 +4,7 @@ The InteractML Plugin is available for free on the [Unreal Marketplace](https://
 
 # Project
 
->🔨TODO: Properly verify and flesh out this list
+>🔨TODO: Properly verify and flesh out this list. Can't really test the FTUE until the plugin is on the Marketplace.
 
 1. Configure the plugin
 2. Set up your scene
