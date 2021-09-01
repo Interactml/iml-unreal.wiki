@@ -2,8 +2,13 @@
 
 Unreal Engine has many asset types to build experiences and games with such as meshes, textures, sounds, music, animations, etc. These are objects that the application can call upon (loaded into memory) when needed to build and run the world the user experiences. InteractML has it's own custom asset types to help manage the training examples and model state used by running models. These are as follows, with more detail below.
 
-- **Classification Model** - *A trained classification algorithm*
-- **Regression Model** - *A trained regression algorithm*
+<img src="http://placekitten.com/200/300"/>
+
+![test](http://placekitten.com/200/300)
+
+- ![Classification Model](/images/icons/InteractMLClassification_128.png)**Classification Model** - *A trained classification algorithm*
+
+- [[images/icons/InteractMLRegression_128.png]]**Regression Model** - *A trained regression algorithm*
 - **Dynamic Timewarp Model** - *A trained dynamic timewarp algorithm*
 - **Training Set** - *Examples a specific model was trained with*
 - **Label** - *Definition of a composite Label, the type of an Expected Output or Output*
@@ -13,30 +18,30 @@ Unreal Engine has many asset types to build experiences and games with such as m
 
 The three model types have their own corresponding model asset. These store the infomation to operate the model independantly of the examples it was trained with. It is these assets that you train and run using the corresponding "Teach The Machine" and "Machine Learning Robot" Blueprint nodes.
 
->See [[Model Types]] for more details 👉
->See [[Training Models]] & [[Running Models]] for model use 👉
+>See [[Model Types]] for more details 👉  
+>See [[Training Models]] & [[Running Models]] for model use 👉  
 >See [[Data]] for how model data is stored 👉
 
 # Training Set Asset
 
 The training set asset stores recorded input parameters and the expected outputs that go with each one. This infomation is applied to an appropriate model to train it using the "Teach The Machine" Blueprint node.
 
->See [[Training Set]] for more details 👉
->See [[Recording Examples]] for how to build training sets 👉
+>See [[Training Set]] for more details 👉  
+>See [[Recording Examples]] for how to build training sets 👉  
 >See [[Data]] for how example data is stored 👉
 
 # Label Asset
 
 The label asset is used to define composite label types. These define the various values that make up a model output or expected ouput when recording examples. They consist of a list of named types (much like the fields in a structure). These allow the use of multidimensional outputs, particularly useful with the continuous interpolation operation of the Regression model.
 
->See [[Labels]] for more details 👉
+>See [[Labels]] for more details 👉  
 >See [[Training Models]] & [[Running Models]] for label use 👉
 
 # Label Table Asset
 
 As part of the training process it is sometimes useful to be able to pre-define the sets of values that correspond to specific output configurations desired. By using the Label Asset definitions we can build such a table that can be simply indexed when selecting the output we are training for. This helps simplify the training script, reduce chance of error when selecting output to train for, and also speeds up the training process as it is much simpler to select/switch between them.
 
->See [[Labels]] for more details 👉
+>See [[Labels]] for more details 👉  
 >See [[Training Models]] for label table use 👉
 
 
