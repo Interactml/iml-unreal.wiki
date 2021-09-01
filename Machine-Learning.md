@@ -39,4 +39,4 @@ A trained model can be loaded and fed input values as either a continuous proces
 
 
 ----
-👈 [[Setup]] | 🏠 [[Home]] | [[Node Types]] 👉 
+👈 [[Setup]] | 🏠 [[Home]] | [[Model Types]] 👉 
