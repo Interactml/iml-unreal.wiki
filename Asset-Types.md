@@ -14,7 +14,9 @@ Unreal Engine has many asset types to build experiences and games with such as m
 <td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLLabelTable_128.png" alt="Lable Table Asset Icon"/><br><strong>Label Table</strong><br><em>List of Expected Output labels<br>each with explicit values assigned</em></td>
 </tr></table>
 
-Assets are added to your project via the InteractML section of the Unreal Content Browser context menu.
+## Creating New Assets
+
+Assets are added to your project via the **InteractML** section of the Unreal Content Browser context menu.
 
 ![InteractML assets available in the Unreal content browser context](/Interactml/iml-ue4/wiki/images/ui/InteractMLContentBrowserAssetMenu.png)
 
