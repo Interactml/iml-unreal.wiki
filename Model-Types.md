@@ -56,7 +56,7 @@ There are a couple of implications of this mode of operation:
 1. Multi-dimensional outputs (see [[Labels]]) can be operate orthogonally and be largely independant of each other, and better cover the parameter-space and output-space.
 1. Sometimes values *outside* of the trained ranges can be produced.
 
-# [[images/icons/ClassificationIcon_24.png]] The Classification Model
+# [[images/icons/ClassificationIcon_32.png]] The Classification Model
 
 **Sampling** : *Single*
 
@@ -77,7 +77,7 @@ A Classification model takes single sets of parameters and tries to find the clo
 * What colour is this thing?
 * Which enemy should I target next?
 
-# [[images/icons/RegressionIcon_24.png]] The Regression Model
+# [[images/icons/RegressionIcon_32.png]] The Regression Model
 
 **Sampling** : *Single*
 
@@ -100,7 +100,7 @@ Training time is largely affected by the complexity of the output values (i.e. n
 * Hot/cold level in a game of hide-and-seek
 * How difficult should the next enemy wave be?
 
-# [[images/icons/DTWIcon_24.png]] The Dynamic Timewarp Model
+# [[images/icons/DTWIcon_32.png]] The Dynamic Timewarp Model
 
 **Sampling** : *Series*
 
