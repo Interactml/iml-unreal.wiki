@@ -36,9 +36,9 @@ The output(s) can be a simple number or index used to correlate with the input p
 
 >Find out more on the [[Labels]] page 👉
 
-# The Plugin
+# The Software
 
-The InteractML system is a code plugin that fully integrates into the Unreal Engine game development system. It adds custom asset types for models and training data, custom Blueprint nodes for recording data, and training/running models, and custom views on some of the data.
+The InteractML system is a plugin code module that fully integrates into the [Unreal Engine](https://www.unrealengine.com/) real-time 3D development system. It adds custom asset types for models and training data, custom [Blueprint](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Blueprints/) nodes for recording data, and training/running models, and custom views on some of the data.
 
 >Find out more on the [[Asset Types]], [[Blueprint Node Types]], and [[Training Set]] pages 👉
 
