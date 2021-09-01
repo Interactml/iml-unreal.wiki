@@ -20,7 +20,7 @@ Assets are added to your project via the **InteractML** section of the Unreal Co
 
 ![InteractML assets available in the Unreal content browser context](/Interactml/iml-ue4/wiki/images/ui/InteractMLContentBrowserAssetMenu.png)
 
-# Model Assets
+# <img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLClassification_128.png" width="32"/> <img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLRegression_128.png" width="32"/> <img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLDynamicTimewarp_128.png" width="32"/> Model Assets
 
 The three model types have their own corresponding model asset. These store the infomation to operate the model independantly of the examples it was trained with. It is these assets that you train and run using the corresponding "Teach The Machine" and "Machine Learning Robot" Blueprint nodes.
 
@@ -28,7 +28,7 @@ The three model types have their own corresponding model asset. These store the 
 >See [[Training Models]] & [[Running Models]] for model use 👉  
 >See [[Data]] for how model data is stored 👉
 
-# Training Set Asset
+# <img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLTrainingSet_128.png" width="32"/> Training Set Asset
 
 The training set asset stores recorded input parameters and the expected outputs that go with each one. This infomation is applied to an appropriate model to train it using the "Teach The Machine" Blueprint node.
 
@@ -36,14 +36,14 @@ The training set asset stores recorded input parameters and the expected outputs
 >See [[Recording Examples]] for how to build training sets 👉  
 >See [[Data]] for how example data is stored 👉
 
-# Label Asset
+# <img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLLabel_128.png" width="32"/> Label Asset
 
 The label asset is used to define composite label types. These define the various values that make up a model output or expected ouput when recording examples. They consist of a list of named types (much like the fields in a structure). These allow the use of multidimensional outputs, particularly useful with the continuous interpolation operation of the Regression model.
 
 >See [[Labels]] for more details 👉  
 >See [[Training Models]] & [[Running Models]] for label use 👉
 
-# Label Table Asset
+# <img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLLabelTable_128.png" width="32"/> Label Table Asset
 
 As part of the training process it is sometimes useful to be able to pre-define the sets of values that correspond to specific output configurations desired. By using the Label Asset definitions we can build such a table that can be simply indexed when selecting the output we are training for. This helps simplify the training script, reduce chance of error when selecting output to train for, and also speeds up the training process as it is much simpler to select/switch between them.
 
