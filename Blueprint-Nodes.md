@@ -20,7 +20,7 @@ These four main nodes provide the majority of the functionality you will need to
 
 >💡NOTE: Apart from the Parameter Collection node, the main functionality of these nodes is only active when one of the (bool) control inputs is active. For proper operation, they need to have their execution inputs [[images/ui/Pin_Exec.png]] connected up and running on every engine tick, i.e. somehow fed from an **Event Tick** blueprint node somewhere.
 
-## Collect All The Things
+## Parameter Collection Node
 
 The first node you will need is the Parameter Collection node.  This is used to combine the assorted input values you will be training and matching against.  These are the values the drive your system.  They could be player position, hand positions, head orientation, mouse position, button states, or any else that falls under the loose category of 'an input'.
 
@@ -42,7 +42,7 @@ The following Parameter types are supported by the New Parameter input pins:
 
 Pins can be added as needed via the **Add Pin +** button on the node and removed by right clicking on the input pin and selecting **Remove parameter**. The type of the pin is set when you first connect to each un-typed [[images/ui/Pin_Wild.png]] **New Parameter** pin.
 
-## Example Recorder
+## Example Recording Node
 
 Next you will need to record the examples the machine learning model will learn from.  This is done using the Example Recorder node.
 
@@ -85,7 +85,7 @@ The Example Recorder has configuration options that are not designed to be chang
 * **Mode** - The Example Recorder can operate in *Single* sampling or *Series* sampling mode, affecting the behaviour of the **Record** pin and how many samples of the **Live Parameters** pin are taken.
 * **Label Type** - The Example Recorded can associate Live Parameters with either a *Simple* numeric (float) Expected Output or a more complex *Composite* Expected Output. Changing this option affects the data type of the Expected Output pin. Select a [Label] (asset) type from the drop-down UI in the details panel for the node. The "None" option will switch the *Expected Output* to the simple numeric mode.
 
-## Teach The Machine
+## Model Training Node
 
 Once you have recorded some examples you need to train a model with them.  The "Teach The Machine" node performs this function, associating a training set with a model and triggering the training process.
 
@@ -124,11 +124,55 @@ The training node can operate in the background (asynchronously), to avoid stall
 
 [[images/ui/Node_TeachTheMachine_Async.png]]
 
-* **Training** [[images/ui/Pin_Bool.png]] - is the model currently being trained? (true whilst training ongoing in the background)
-* **Completed** [[images/ui/Pin_Exec.png]] - execution output that is fired for one tick after the training has completed
+* **Training** [[images/ui/Pin_Bool.png]] - Is the model currently being trained? (true whilst training ongoing in the background)
+* **Completed** [[images/ui/Pin_Exec.png]] - Execution output that is fired for one tick after the training has completed
 
-## Machine Learning Robot
+## Model Running Node
+
+To then use the trained model you need to add the "Machine Learning Robot" node to a graph.  This is the end product of all the above work and represents a straightforward functional unit you can drop into graphs as a single node for recognising patterns in parameter data and driving other systems with the results.
+
+The node takes a model asset and some current live parameters and provides the output closest to the one it recognises from the examples it was trained on.
+
 [[images/ui/Node_MachineLearningRobot.png]]
+
+### Targets
+
+The [[images/ui/Pin_Object.png]] **Model** input should be provided with a model object to run and the [[images/ui/Pin_Struct.png]] **Live Parameters** input fed from a parameter collection node (directly or indirectly). Normally you can just select existing assets in the drop-down menus on the pins from the project somewhere but it could be passed in from some selection logic for more advanced use cases.  The model will run on the live input values and produce output values accordingly as it recognised patterns in the live values it learned from the training stage.
+
+>See [[Asset Types]] for more on the model asset type 👉
+
+### Control Inputs
+
+The model is only run when requested according to the Run input pin:
+
+* [[images/ui/Pin_Bool.png]] **Run** - Run the model against the current input parameters to produce an appropriate output
+
+This input is a Boolean value meaning it can be true or false.
+
+* ***Single* Sampling** - For models that operate on a single sample the run function is triggered on any frame tick where the input is true. Typically you can just hook up a toggle button input to this to turn the run on or off, alternately for standalone operation it can just be left set to true.
+* ***Series* Sampling** - For models that operate on a series of samples then they are accumulated internally all the time the Run input is true and only when it is set false ('falling edge trigger') will the model be run on the accumulated sequence of parameters. After a run the accumulated input is cleared ready for another accumulation run.
+
+### Output
+
+The Machine Learning Robot node has the following output:
+
+* **Output** [[images/ui/Pin_Float.png]] - Result of running the model on the input parameters, one of the expected outputs trained with or a mix of them (according to whether it's a discrete or continuous mode model).
+
+### Configuration
+
+The running node has configuration options that are not designed to be changed dynamically at runtime but are static options that majorly affect the behaviour and available input/output pins of the node. These have to be applied at edit time only as the node graph is affected by these options.
+
+* **Label Type** - The type of output expected, this is either Simple (float) output or Composite (structured) output and should match the type of Expected Output used when recording the training set the model was trained on.
+* **Background Operation** - The running node can operate in the background (asynchronously), see below for details.
+
+### Background Operation
+
+The running node can operate in the background (asynchronously), to avoid stalling the main engine thread and rendering. This is needed when running the model takes a while or an application can't afford any rendering interruptions (e.g. VR). Enabling this changes the operating mode and provides some additional outputs:
+
+[[images/ui/Node_MachineLearningRobot_Async.png]]
+
+* **Running** [[images/ui/Pin_Bool.png]] - Is the model currently running? (true whilst a run is ongoing in the background)
+* **Completed** [[images/ui/Pin_Exec.png]] - Execution output that is fired for one tick after the run has completed on the current input parameter set.
 
 ----
 👈 [[Asset Types]] | 🏠 [[Home]] | [[Collecting Parameters]] 👉 
