@@ -39,6 +39,6 @@ This can be wired up to your input sources (after any pre processing) and produc
 
 [[images/ui/Example_CollectAllTheThings.png]]
 
-Here, the actors position (a 3D vector) and bearing (single float yaw value) are combined into a parameter set and fed into a classification model to produce a single numerical output value.
+Here, the actors position (a 3D vector) and bearing (as a 2D direction vector) are combined into a parameter set.  This parameter set equates to a total of 5 float values (see node title text).  This is then fed into a classification model to produce a single numerical output value each time it is run.
 
 # Collection Functions
