@@ -23,8 +23,22 @@ Parameters can be pre-processed before passing into the ML systems to be better 
 
 Input parameters are handled internally as an array of numerical values (floats), but for convenience this is hidden and parameters can be provided as a wider variety of data types. The following types are supported:
 
-
+* [[images/ui/Pin_Int.png]] **Integer** - whole numbers (-1, 0, 1, 2, 3, etc.)
+* [[images/ui/Pin_Float.png]] **Float** - real numbers (1.0, 3.1415, -98.76, etc.)
+* [[images/ui/Pin_Bool.png]] **Boolean** - logical values (false or true)
+* [[images/ui/Pin_Struct.png]] **2D Vector** - two floating point numbers (e.g. a point, size, or direction in two dimensions)
+* [[images/ui/Pin_Vector.png]] **3D Vector** - three floating point numbers (e.g. a point, size, or direction in three dimensions)
+* [[images/ui/Pin_Struct.png]] **Rotation** - rotation information
+* [[images/ui/Pin_Struct.png]] **Colour** - Red, Green, Blue (and alpha) values in floating point form (0.0 to 1.0 for each channel)
 
 # Collect All The Things!
+
+A Blueprint node called "Collect All The Things!" is provided to capture a set of parameters into the internal numerical form for passing around the node graphs and into recording and running nodes.
+
+[[images/ui/Node_CollectAllTheThings.png]]
+
+This can be wired up to your input sources (after any pre processing) and produces a single connection that can be routed to the nodes set up for recording into a Training Set or the running of a trained Model.
+
+
 
 # Collection Functions
