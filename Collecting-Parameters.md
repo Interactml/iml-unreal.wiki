@@ -51,6 +51,8 @@ This then makes using them as simple as dropping in a single node in each place 
 
 [[images/ui/Example_UsePlayerParameters.png]]
 
+>💡This requires the enabling and hooking up of the extra Actor input on the parameter collection node, this is because the Actor that normally provides context for the node to run in isn't present when it's abstracted out from an Actor's own script into a function library. See [[Utility Blueprints]] for details 👉
+
 >Learn more about 🔗[Blueprint Macro & Function Libraries](https://docs.unrealengine.com/4.26/en-US/ProgrammingAndScripting/Blueprints/UserGuide/Types/MacroLibrary/) 👉
 
 ----
