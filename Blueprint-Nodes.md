@@ -84,10 +84,50 @@ The Example Recorder has configuration options that are not designed to be chang
 * **Label Type** - The Example Recorded can associate Live Parameters with either a *Simple* numeric (float) Expected Output or a more complex *Composite* Expected Output. Changing this option affects the data type of the Expected Output pin. Select a [Label] (asset) type from the drop-down UI in the details panel for the node. The "None" option will switch the *Expected Output* to the simple numeric mode.
 
 ## Teach The Machine
+
+Once you have recorded some examples you need to train a model with them.  The "Teach The Machine" node performs this function, associating a training set with a model and triggering the training process.
+
 [[images/ui/Node_TeachTheMachine.png]]
+
+### Targets
+
+The ⚪**Model** and ⚪**Training Set** inputs should be provided with a model object to be trained and a training set object to provide examples to train from. Normally you can just select existing assets in the drop-down menus on the pins from the project somewhere but it could be passed in from some selection logic for more advanced use cases.  The model will be trained with the provided examples and store everything it needs to then run.
+
+>See [[Asset Types]] for more on these asset types 👉
+
+### Control Inputs
+
+The operation of the training node is only active when requested and there are several functions that can be performed:
+
+* 🔴**Train** - Train the model using the provided training set of examples
+* 🔴**Reset** - Reset the model to an untrained state (as-if a new asset)
+
+These inputs are Boolean values meaning they can be true or false. Their functions are activated when the input goes from false to true ('rising edge trigger'). Typically you can just hook up a button input to these to operate them.
+
+### Outputs
+
+The Teach The Machine node has additional outputs as follows:
+
+* 🔴**Trained** - Get the current state of the connected model, whether it is trained (true) or untrained (false).
+
+### Configuration
+
+The training node has configuration options that are not designed to be changed dynamically at runtime but are static options that majorly affect the behaviour and available input/output pins of the node. These have to be applied at edit time only as the node graph is affected by these options.
+
+* **Background Operation** - The training node can operate in the background (asynchronously), see below for details.
+
+### Background Operation
+
+The training node can operate in the background (asynchronously), to avoid stalling the main engine thread and rendering. This is needed when training operations are long or an application can't afford any rendering interruptions (e.g. VR). Enabling this changes the operating mode and provides some additional outputs:
+
+[[images/ui/Node_TeachTheMachine_Async.png]]
+
+* 🔴**Training** - is the model currently being trained? (true whilst training ongoing in the background)
+* 
+
 
 ## Machine Learning Robot
 [[images/ui/Node_MachineLearningRobot.png]]
 
 ----
-👈 [[Asset Types] | 🏠 [[Home]] | [[Collecting Parameters]] 👉 
+👈 [[Asset Types]] | 🏠 [[Home]] | [[Collecting Parameters]] 👉 
