@@ -46,20 +46,48 @@ Next you will need to record the examples the machine learning model will learn 
 
 [[images/ui/Node_ExampleRecorder.png]]
 
-This takes a Training Set object to record into, the Parameters and Ouputs that are to be associated together as an example, and several control pins.
+This takes a Training Set object to record into, the Parameters and Ouputs that are to be associated together as an example, and several control pins. The Example Recorder node also has some configuration options available in the details panel when the node is selected.
 
 ### Training Set Input
 
+The ⚪**Training Set** input should be provided with a training set object to perform recording of examples. Normally you can just select an existing asset in the drop-down menu on the pin from the project somewhere but it could be passed in from some selection logic for more advanced use cases.  The asset will be updated with any examples recorded in it.
+
+>See [[Asset Types]] for more on the Training Set asset 👉
 
 ### Example Inputs
 
+The 🔵**Live Parameters** pin is fed with parameter data (originating from a "Collect All The Things" node somewhere) and when recording is activated forms the set of values associated with the current **Expected Ouput** state.
+
+The 🟡**Expected Output** pin is used to specify the set of outputs a running model is expected to produce when it's inputs match the set of values currently on the **Live Parameters** pin. The **Expected Output** pin can operate in one of two modes according to the node configuration (see below):
+
+* **Simple** - a single floating point value
+* **Composite** - a set of values defined according to the configured Label type
 
 ### Control Inputs
 
+The operation of the recording node is only active when requested and there are several functions that can be performed:
 
+* 🔴**Record** - Record an example, either a single snapshot or a series of values (if configured as a Series recorder, see below)
+* 🔴**Delete Last** - Delete the newest recorded example from the training set (like an Undo for recording)
+* 🔴**Delete Output** - Deletes all examples associated with the current Expected Output value
+* 🔴**Delete All** - Deletes all recorded examples leaving the training set empty (as-if a new training set)
+
+These inputs are Boolean values meaning they can be true or false. Their functions are activated when the input goes from false to true ('rising edge trigger'). Typically you can just hook up a button input to these to operate them.
+
+For *Series Recording* the **Record** input is 'active high' meaning that it records a sequence of parameters for every update tick that the input is true. This allows sequences to be recorded into a single example and associated with the Expected Output (taken at the start of recording).
+
+### Configuration
+
+The Example Recorder has configuration options that are not designed to be changed dynamically at runtime but are static options that majorly affect the behaviour and available input/output pins of the node. These have to be applied at edit time only as the node graph is affected by these options.
+
+* **Mode** - The Example Recorder can operate in *Single* sampling or *Series* sampling mode, affecting the behaviour of the **Record** pin and how many samples of the **Live Parameters** pin are taken.
+* **Label Type** - The Example Recorded can associate Live Parameters with either a *Simple* numeric (float) Expected Output or a more complex *Composite* Expected Output. Changing this option affects the data type of the Expected Output pin. Select a [Label] (asset) type from the drop-down UI in the details panel for the node. The "None" option will switch the *Expected Output* to the simple numeric mode.
 
 ## Teach The Machine
 [[images/ui/Node_TeachTheMachine.png]]
 
 ## Machine Learning Robot
 [[images/ui/Node_MachineLearningRobot.png]]
+
+----
+👈 [[Asset Types] | 🏠 [[Home]] | [[Collecting Parameters]] 👉 
