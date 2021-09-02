@@ -42,13 +42,17 @@ The following Parameter types are supported by the New Parameter input pins:
 
 Pins can be added as needed via the **Add Pin +** button on the node and removed by right clicking on the input pin and selecting **Remove parameter**. The type of the pin is set when you first connect to each un-typed [[images/ui/Pin_Wild.png]] **New Parameter** pin.
 
+>See [[Collecting Parameters]] for a more in-depth look at using this node 👉
+
 ## Example Recording Node
 
 Next you will need to record the examples the machine learning model will learn from.  This is done using the Example Recorder node.
 
+This takes a Training Set object to record into, the Parameters and Ouputs that are to be associated together as an example, and several control pins. The Example Recorder node also has some configuration options available in the details panel when the node is selected.
+
 [[images/ui/Node_ExampleRecorder.png]]
 
-This takes a Training Set object to record into, the Parameters and Ouputs that are to be associated together as an example, and several control pins. The Example Recorder node also has some configuration options available in the details panel when the node is selected.
+>See [[Recording Examples]] for a more in-depth look at using this node 👉
 
 ### Training Set Input
 
@@ -90,6 +94,8 @@ The Example Recorder has configuration options that are not designed to be chang
 Once you have recorded some examples you need to train a model with them.  The "Teach The Machine" node performs this function, associating a training set with a model and triggering the training process.
 
 [[images/ui/Node_TeachTheMachine.png]]
+
+>See [[Training Models]] for a more in-depth look at using this node 👉
 
 ### Targets
 
@@ -134,6 +140,8 @@ To then use the trained model you need to add the "Machine Learning Robot" node 
 The node takes a model asset and some current live parameters and provides the output closest to the one it recognises from the examples it was trained on.
 
 [[images/ui/Node_MachineLearningRobot.png]]
+
+>See [[Running Models]] for a more in-depth look at using this node 👉
 
 ### Targets
 
