@@ -61,7 +61,7 @@ There are a couple of implications of this mode of operation:
 
 **Sampling** : *Single*
 
-**Output** : *Discreet*
+**Output** : *Discrete*
 
 **Performance** : *Fast to train, fast to run*
 
@@ -105,7 +105,7 @@ Training time is largely affected by the complexity of the output values (i.e. n
 
 **Sampling** : *Series*
 
-**Output** : *Discreet*
+**Output** : *Discrete*
 
 **Performance** : *Fast to train, slow to run*
 
