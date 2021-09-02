@@ -43,7 +43,7 @@ Here, the actors position (a 3D vector) and bearing (as a 2D direction vector) a
 
 # Collection Functions
 
-The recording process and the running process both require input parameters, but it is likely that these two functions will be performed in different parts of the project in different Blueprints and possibly on different Actors.  Since the parameters are usually going to come from the same source and pass through the same pre-processing it makes sense to wrap this up in a Blueprint Library function.
+Recording and running both require input parameters, but it is likely that these two processes will be performed in different parts of the project, in different Blueprints, and possibly on different Actors. Since the parameters are usually going to come from the same source and pass through the same pre-processing it makes sense to wrap this up in a Blueprint Library function.
 
 [[images/ui/Example_CollectPlayerParameters.png]]
 
