@@ -43,9 +43,15 @@ Here, the actors position (a 3D vector) and bearing (as a 2D direction vector) a
 
 # Collection Functions
 
-The recording process and the running process both require input parameters, but it is likely that these two functions will be performed in different parts of the project in different Blueprints and possibly on different Actors.  Since the parameters are usually going to come from the same source and pass through the same pre-processing, it makes sense to wrap this up in a Blueprint Library function to make using them as simple as dropping in a single node in each place it's needed.
+The recording process and the running process both require input parameters, but it is likely that these two functions will be performed in different parts of the project in different Blueprints and possibly on different Actors.  Since the parameters are usually going to come from the same source and pass through the same pre-processing it makes sense to wrap this up in a Blueprint Library function.
 
+[[images/ui/Example_CollectPlayerParameters.png]]
 
+This then makes using them as simple as dropping in a single node in each place it's needed.
+
+[[images/ui/Example_UsePlayerParameters.png]]
+
+>Learn more about 🔗[Blueprint Macro & Function Libraries](https://docs.unrealengine.com/4.26/en-US/ProgrammingAndScripting/Blueprints/UserGuide/Types/MacroLibrary/) 👉
 
 ----
 👈 [[Blueprint Nodes]] | 🏠 [[Home]] | [[Recording Examples]] 👉
