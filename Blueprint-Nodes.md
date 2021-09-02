@@ -18,7 +18,14 @@ The custom nodes provided are under the **InteractML** section of the node graph
 
 These four main nodes provide the majority of the functionality you will need to build machine learning systems in Unreal.
 
+* Parameter Collection
+* Example Recording
+* Model Training
+* Model Running
+
 >💡NOTE: Apart from the Parameter Collection node, the main functionality of these nodes is only active when one of the (bool) control inputs is active. For proper operation, they need to have their execution inputs [[images/ui/Pin_Exec.png]] connected up and running on every engine tick, i.e. somehow fed from an **Event Tick** blueprint node somewhere.
+
+>See [[Utility Blueprints]] to learn about other support nodes and functionality that is available 👉
 
 ## Parameter Collection Node
 
