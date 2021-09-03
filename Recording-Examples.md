@@ -49,7 +49,7 @@ Record is used in two different ways depending on whether the model you are usin
 * *Single Sampling* - A single sample is recorded every time the **Record** input transitions from false to true ('rising edge' trigger).
 * *Series Sampling* - A new series of samples starts recording when the **Record** input transitions from false to true, and keeps recording additional samples every frame tick until the **Record** signal becomes false. At this point the whole recorded series of parameters is added as a single example to the Training Set. The example is associated with the **Expected Output** value that was present at the start of recording.
 
-🔨TODO: screenshot of a recording input triggered from a button press/release
+[[images/ui/Example_RecordingButtonInput.png]]
 
 ## Deleting Examples
 
@@ -58,6 +58,8 @@ Deletion is immediate at the point any of the delete pins transitions from false
 * **Delete Last** - Delete the newest recorded example from the training set (like an Undo for recording)
 * **Delete Output** - Deletes all examples associated with the current **Expected Output** value
 * **Delete All** - Deletes all recorded examples leaving the training set empty (as-if a new training set)
+
+These inputs can be triggered using the same techniques that the Record input is driven with.
 
 >💡 Although you don't need to expose these to the user, it can make the recording/training process much nicer to use if you at least support the 'Delete Last' function so they can Undo accidental or bad examples.
 
@@ -71,7 +73,7 @@ Any changes made by using the node are applied to the Training Set asset and wil
 
 The Example Recorder node has a **Changed** output pin that will transition true briefly (one frame tick) each time a new example is recorded (or deleted) and can be used to trigger audio/visual feedback that a recording has taken place.
 
-🔨TODO: screenshot of Changed output driving audio trigger
+[[images/ui/Example_RecordTriggerSound.png]]
 
 ## Data
 
