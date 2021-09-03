@@ -36,14 +36,49 @@ Composite types are a bit more fiddly to arrange as having several values to man
 
 🔨TODO: screenshot of label table lookup
 
-# Triggering Record
+# User Interaction
 
-# Deleting Examples
+Recording is normally something done separately to actually running a model since it's equivalent to 'configuration' of your application rather then the running of it which is the 'normal operation' phase. Of course, you *can* build applications that feature recording and training as part of their functionality if you want to as well.
+
+The recording process is a bit more 'hands-on' than just running the model in its final application role and so typically needs a bunch of user input handling script to drive it. There are several functions that will need hooking up to support it and some brief examples of these are given below. It is beyond the scope of this documentation to describe a more sophisticated and flexible input system, but the provided [[Demo Project]] uses such systems and you can learn from and reuse those as you see fit.
+
+## Triggering Record
+
+Record is used in two different ways depending on whether the model you are using is Single Sampling based or Series Sampling based, that-is, if each example has one snapshot of the input parameters stored in it or if it has a sequence of snapshots. The way these are triggered differs slightly:
+
+* *Single Sampling* - A single sample is recorded every time the **Record** input transitions from false to true ('rising edge' trigger).
+* *Series Sampling* - A new series of samples starts recording when the **Record** input transitions from false to true, and keeps recording additional samples every frame tick until the **Record** signal becomes false. At this point the whole recorded series of parameters is added as a single example to the Training Set. The example is associated with the **Expected Output** value that was present at the start of recording.
+
+🔨TODO: screenshot of a recording input triggered from a button press/release
+
+## Deleting Examples
+
+Deletion is immediate at the point any of the delete pins transitions from false to true ('rising edge' trigger). There are three different delete operations you can perform.
+
+* **Delete Last** - Delete the newest recorded example from the training set (like an Undo for recording)
+* **Delete Output** - Deletes all examples associated with the current **Expected Output** value
+* **Delete All** - Deletes all recorded examples leaving the training set empty (as-if a new training set)
+
+>💡 Although you don't need to expose these to the user, it can make the recording/training process much nicer to use if you at least support the 'Delete Last' function so they can Undo accidental or bad examples.
+
+>💡 Recorded examples can be inspected and deleted using the Training Set Asset window in the editor as well, see [[Training Set]] for information 👉
 
 # Results
 
+Any changes made by using the node are applied to the Training Set asset and will result in a number of things happening:
+
 ## Outputs
+
+The Example Recorder node has a **Changed** output pin that will transition true briefly (one frame tick) each time a new example is recorded (or deleted) and can be used to trigger audio/visual feedback that a recording has taken place.
+
+🔨TODO: screenshot of Changed output driving audio trigger
 
 ## Data
 
->Data
+The Training Set asset will be marked as modified and mean that it shows up as unsaved in the editor. You will need to save the asset to commit the changes to disk. This can either be done using the normal Unreal Editor Save function, or if you are recording in a standalone application you can call the InteractML Save function (see [[Utility Blueprints]] for more informations).
+
+>💡 Running in-editor will modify the asset, but it may not show as modified until you end the Play-in-Editor session.
+> See [[Data]] for information how how/where the recorded example data is stored 👉
+
+----
+👈 [[Collecting Parameters]] | 🏠 [[Home]] | [[Training Models]] 👉
