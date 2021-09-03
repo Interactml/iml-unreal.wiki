@@ -26,7 +26,7 @@ The three model types have their own corresponding model asset. These store the 
 
 >See [[Model Types]] for more details 👉  
 >See [[Training Models]] & [[Running Models]] for model use 👉  
->See [[Data]] for how model data is stored 👉
+>See [[Your Data]] for how model data is stored 👉
 
 # <img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLTrainingSet_128.png" width="32"/> Training Set Asset
 
@@ -34,7 +34,7 @@ The training set asset stores recorded input parameters and the expected outputs
 
 >See [[Training Set]] for more details 👉  
 >See [[Recording Examples]] for how to build training sets 👉  
->See [[Data]] for how example data is stored 👉
+>See [[Your Data]] for how example data is stored 👉
 
 # <img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLLabel_128.png" width="32"/> Label Asset
 
