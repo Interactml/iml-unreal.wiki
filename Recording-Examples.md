@@ -36,6 +36,10 @@ Composite types are a bit more fiddly to arrange as having several values to man
 
 [[images/ui/Example_OutputValueTableLookup.png]]
 
+To switch between the simple and choose the composite output type, select the node and change the Label Type value in the Details panel.
+
+[[images/ui/Example_RecorderConfiguration.png]]
+
 # User Interaction
 
 Recording is normally something done separately to actually running a model since it's equivalent to 'configuration' of your application rather then the running of it which is the 'normal operation' phase. Of course, you *can* build applications that feature recording and training as part of their functionality if you want to as well.
