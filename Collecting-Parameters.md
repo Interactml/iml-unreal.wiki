@@ -13,11 +13,11 @@ Parameters can come from a variety of sources, including; player position and or
 
 Parameters can be pre-processed before passing into the ML systems to be better presentable for training and recognition purposes. Examples of this might be:
 
-* Normalisation - Although most of the algorithms are scale and range agnostic you may need to remap different sources into a comparable range.
-* Re-framing - Removal of absolute values is useful to give better objectivity to the recognition (e.g. VR controller position should be relative to the head and not in world space).
-* Projection - Some values that have wrapping issues (such as angles, particularly direction) don't work well due to discontinuities and are better projected into another form (e.g. cartesian direction vector) and then projected back after the ML system.
-* Filtering - Some sources are too noisy for direct training and better filtered to remove high frequency components (e.g. head or joystick position).
-* Reduction - Some sources are too high bandwidth and should be reduced by some method to distil fundamental properties out to match against (e.g. representing an audio waveform as its frequency spectrum).
+* **Normalisation** - Although most of the algorithms are scale and range agnostic you may need to remap different sources into a comparable range.
+* **Re-framing** - Removal of absolute values is useful to give better objectivity to the recognition (e.g. VR controller position should be relative to the head and not in world space).
+* **Projection** - Some values that have wrapping issues (such as angles, particularly direction) don't work well due to discontinuities and are better projected into another form (e.g. cartesian direction vector) and then projected back after the ML system.
+* **Filtering** - Some sources are too noisy for direct training and better filtered to remove high frequency components (e.g. head or joystick position).
+* **Reduction** - Some sources are too high bandwidth and should be reduced by some method to distil fundamental properties out to match against (e.g. representing an audio waveform as its frequency spectrum).
 
 # Parameter Data Types
 
