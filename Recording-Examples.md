@@ -46,8 +46,8 @@ The recording process is a bit more 'hands-on' than just running the model in it
 
 Record is used in two different ways depending on whether the model you are using is Single Sampling based or Series Sampling based, that-is, if each example has one snapshot of the input parameters stored in it or if it has a sequence of snapshots. The way these are triggered differs slightly:
 
-* *Single Sampling* - A single sample is recorded every time the **Record** input transitions from false to true ('rising edge' trigger).
-* *Series Sampling* - A new series of samples starts recording when the **Record** input transitions from false to true, and keeps recording additional samples every frame tick until the **Record** signal becomes false. At this point the whole recorded series of parameters is added as a single example to the Training Set. The example is associated with the **Expected Output** value that was present at the start of recording.
+* **Single Sampling** - A single sample is recorded every time the **Record** input transitions from false to true ('rising edge' trigger).
+* **Series Sampling** - A new series of samples starts recording when the **Record** input transitions from false to true, and keeps recording additional samples every frame tick until the **Record** signal becomes false. At this point the whole recorded series of parameters is added as a single example to the Training Set. The example is associated with the **Expected Output** value that was present at the start of recording.
 
 [[images/ui/Example_RecordingButtonInput.png]]
 
@@ -81,7 +81,7 @@ The Training Set asset will be marked as modified and mean that it shows up as u
 
 >💡 Running in-editor will modify the asset, but it may not show as modified until you end the Play-in-Editor session.
 
-> See [[Data]] for information how how/where the recorded example data is stored 👉
+> See [[Your Data]] for information how how/where the recorded example data is stored 👉
 
 ----
 👈 [[Collecting Parameters]] | 🏠 [[Home]] | [[Training Models]] 👉
