@@ -94,7 +94,7 @@ For *Series Recording* the **Record** input is 'active high' meaning that it rec
 The Example Recorder has configuration options that are not designed to be changed dynamically at runtime but are static options that majorly affect the behaviour and available input/output pins of the node. These have to be applied at edit time only as the node graph is affected by these options.
 
 * **Mode** - The Example Recorder can operate in *Single* sampling or *Series* sampling mode, affecting the behaviour of the **Record** pin and how many samples of the **Live Parameters** pin are taken.
-* **Label Type** - The Example Recorded can associate Live Parameters with either a *Simple* numeric (float) Expected Output or a more complex *Composite* Expected Output. Changing this option affects the data type of the Expected Output pin. Select a [Label] (asset) type from the drop-down UI in the details panel for the node. The "None" option will switch the *Expected Output* to the simple numeric mode.
+* **Label Type** - The Example Recorded can associate Live Parameters with either a *Simple* numeric (float) Expected Output or a more complex *Composite* Expected Output. Changing this option affects the data type of the Expected Output pin. Select one of the [[Labels]] (asset) from the drop-down UI in the details panel for the node. The "None" option will switch the *Expected Output* to the simple numeric mode.
 
 ## Model Training Node
 
