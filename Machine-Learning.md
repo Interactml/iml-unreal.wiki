@@ -1,6 +1,6 @@
 # Overview
  
-Machine learning is the application of computers to tasks that are normally considered human activities, that-is learn what something looks like and then be able to recognise the same things at a later date. Instead however the computer is given sets of values to learn and recognise and identifies them via a simple value (or set of values) later. It is up to the implementer how the real-world 'things' are mapped to values and later indicated.
+Machine learning is the application of computers to learning and recognition tasks that are normally considered human activities and referred to as "Supervised Learning". The computer can learn what something looks like from examples and then be able to recognise the same things at a later date. Instead of vision and other human senses however, the computer is given sets of numerical values to learn and recognise, and identifies them via a simple value (or set of values) later. It is up to the implementer how the real-world 'things' are mapped to values and later indicated.
 
 # What Are Models?
 
