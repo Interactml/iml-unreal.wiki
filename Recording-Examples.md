@@ -75,7 +75,7 @@ The Example Recorder node has a **Changed** output pin that will transition true
 
 ## Data
 
-The Training Set asset will be marked as modified and mean that it shows up as unsaved in the editor. You will need to save the asset to commit the changes to disk. This can either be done using the normal Unreal Editor Save function, or if you are recording in a standalone application you can call the InteractML Save function (see [[Utility Blueprints]] for more informations).
+The Training Set asset will be marked as modified and mean that it shows up as unsaved in the editor. You will need to save the asset to commit the changes to disk. This can either be done using the normal Unreal Editor Save function, or if you are recording in a standalone application you can call the InteractML Save function (see [[Utility Blueprints]]).
 
 >💡 Running in-editor will modify the asset, but it may not show as modified until you end the Play-in-Editor session.
 
