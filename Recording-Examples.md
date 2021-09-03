@@ -38,7 +38,7 @@ Composite types are a bit more fiddly to arrange as having several values to man
 
 To switch between the simple and choose the composite output type, select the node and change the Label Type value in the Details panel.
 
-[[images/ui/Example_RecorderConfiguration.png]]
+[[images/ui/Example_RecorderConfigureLabel.png]]
 
 # User Interaction
 
@@ -48,12 +48,18 @@ The recording process is a bit more 'hands-on' than just running the model in it
 
 ## Triggering Record
 
+The record input can be bound to a controller button or key using standard Blueprint nodes. A simple example might look like this:
+
+[[images/ui/Example_RecordingButtonInput.png]]
+
 Record is used in two different ways depending on whether the model you are using is Single Sampling based or Series Sampling based, that-is, if each example has one snapshot of the input parameters stored in it or if it has a sequence of snapshots. The way these are triggered differs slightly:
 
 * **Single Sampling** - A single sample is recorded every time the **Record** input transitions from false to true ('rising edge' trigger).
 * **Series Sampling** - A new series of samples starts recording when the **Record** input transitions from false to true, and keeps recording additional samples every frame tick until the **Record** signal becomes false. At this point the whole recorded series of parameters is added as a single example to the Training Set. The example is associated with the **Expected Output** value that was present at the start of recording.
 
-[[images/ui/Example_RecordingButtonInput.png]]
+To configure the sampling mode of the node, select it and change the **Mode** value in the Details panel.
+
+[[images/ui/Example_RecorderConfigureMode.png]]
 
 ## Deleting Examples
 
