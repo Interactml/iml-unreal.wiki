@@ -18,7 +18,7 @@ InteractML brings machine learning visual scripting to Unreal, empowering creato
 1. [[Running Models]] *- How to run a model*
 1. [[Training Set]] *- Training set specifics, including editing window*
 1. [[Labels]] *- Label and Label Table asset specifics and use*
-1. [[Data]] *- How and where the example and model data is stored and what you can do with it*
+1. [[Your Data]] *- How and where the example and model data is stored and what you can do with it*
 1. [[Demo Project]] *- Information on all the demos available, what they show, and how they are set up*
 1. [[Utility Blueprints]] *- Details of the demo blueprints, helpers, interaction, state, utility*
 1. [[Technical]] *- Some technical/implementation details, diagrams, and designs*
