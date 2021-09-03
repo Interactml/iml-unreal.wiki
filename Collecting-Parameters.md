@@ -35,6 +35,8 @@ Input parameters are handled internally as an array of numerical values (floats)
 
 A Blueprint node called "Collect All The Things!" is provided to capture a set of parameters into the internal numerical form for passing around the node graphs and into recording and running nodes.
 
+>See [[Blueprint-Nodes#parameter-collection-node]] for full connection details 👉
+
 This can be wired up to your input sources (after any pre processing) and produces a single connection that can be routed to the nodes set up for recording into a Training Set or the running of a trained Model.
 
 [[images/ui/Example_CollectAllTheThings.png]]
