@@ -21,4 +21,4 @@ The InteractML Plugin is available for free on the 🔗[Unreal Marketplace](http
 If you require access to the full source for the plugin and example projects have a look at 🔗[the InteractMLUE repository](https://github.com/Interactml/iml-ue4).
 
 ----
-👈 [[Introduction]] | 🏠 [[Home]] | [[Machine Learning]] 👉 
+👈 [[Team and Terms]] | 🏠 [[Home]] | [[Machine Learning]] 👉 
