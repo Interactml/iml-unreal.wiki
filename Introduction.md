@@ -54,4 +54,4 @@ It is available free on the 🔗[Unreal Marketplace](https://www.unrealengine.co
 >... find out on the [[Team and Terms]] page 👉
 
 ----
-🏠 [[Home]] | [[Setup]] 👉 
+🏠 [[Home]] | [[Team and Terms]] 👉 
