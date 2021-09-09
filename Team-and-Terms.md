@@ -56,3 +56,7 @@ Rapidlib References the following, but only the JSON functionality is actually (
 	* Software available at http://www.csie.ntu.edu.tw/~cjlin/libsvm
 * See [Source/3rdParty/LICENSE_LibSVM.txt](https://github.com/Interactml/iml-ue4/blob/master/Plugins/InteractML/Source/3rdParty/LICENSE_LibSVM.txt) for full details
 * Dependency of RapidLib (functionality not used by InteractML plugin)
+
+
+----
+👈 [[Introduction]] | 🏠 [[Home]] | [[Setup]] 👉 
