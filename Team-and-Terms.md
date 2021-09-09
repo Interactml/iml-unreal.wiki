@@ -47,7 +47,7 @@ Rapidlib References the following, but only the JSON functionality is actually (
 * See Source/3rdParty/LICENSE_BayesFilter.txt for full details
 * Dependency of RapidLib (functionality not used by InteractML plugin)
 
-### LIBSVM
+## LIBSVM
 
 * [LibSVM Home site](https://www.csie.ntu.edu.tw/~cjlin/libsvm/)
 * [LibSVM on Github](https://github.com/cjlin1/libsvm)
