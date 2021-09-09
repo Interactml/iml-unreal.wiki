@@ -46,21 +46,12 @@ It is available free on the 🔗[Unreal Marketplace](https://www.unrealengine.co
 
 >Find out more on the [[Setup]] page 👉
 
-# The Team
+# The Team & Terms
 
-The team behind InteractML for Unreal:
-
-* Creative Director: 🔗[Phoenix Perry](https://twitter.com/phoenixperry)
-* Senior Software Developer: 🔗[Sam Swain](https://twitter.com/ga5p0d3)
-* Machine Learning Lead: 🔗[Rebecca Fiebrink](https://twitter.com/RebeccaFiebrink)
-* Artist in residence: 🔗[Bruno Martelli](https://twitter.com/gibsonmartelli)
-* RapidLib Machine Learning Library Developer: 🔗[Michael Zbyszynski](https://www.gold.ac.uk/computing/people/zbyszynski-michael/)
-
-# License
-
-* Licensed under the 🔗[MIT License](https://github.com/Interactml/iml-ue4/blob/master/LICENSE).
-* Source code is available in the 🔗[InteractML GitHub repo](https://github.com/Interactml/iml-ue4).
-
+>Find out about the team behind InteractML...  
+>Find out what the project is made of...  
+>Find out about its terms of use...  
+>... on the [[Team & Terms]] page 👉
 
 ----
 🏠 [[Home]] | [[Setup]] 👉 
