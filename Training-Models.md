@@ -66,8 +66,8 @@ To avoid this, a training node can be switched to *Background Operation* in the 
 
 This changes the nodes outputs slightly, adding two new pins.
 
-* [[images/icons/Pin_Bool.png]] Training - True during the background training process
-* [[images/icons/Pin_Exec.png]] Completed - Executes once when training finished
+* **Training** [[images/ui/Pin_Bool.png]] - Is the model currently being trained? (true whilst training ongoing in the background)
+* **Completed** [[images/ui/Pin_Exec.png]] - Execution output that is fired for one tick after the training has completed
 
 These can be hooked up to provide feedback to the user or trigger a sequence of events that follow training.
 
