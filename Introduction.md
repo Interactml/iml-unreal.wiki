@@ -48,10 +48,10 @@ It is available free on the 🔗[Unreal Marketplace](https://www.unrealengine.co
 
 # The Team & Terms
 
->Find out about the team behind InteractML...  
->Find out what the project is made of...  
->Find out about its terms of use...  
->... on the [[Team & Terms]] page 👉
+>Who is behind InteractML?  
+>What is InteractML made of?  
+>What are its terms of use?  
+>... find out on the [[Team and Terms]] page 👉
 
 ----
-🏠 [[Home]] | [[Setup]] 👉 
+🏠 [[Home]] | [[Team and Terms]] 👉 

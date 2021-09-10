@@ -7,6 +7,7 @@ InteractML brings machine learning visual scripting to Unreal, empowering creato
 # Contents
 
 1. [[Introduction]] *- About the project, the plugin, and some typical use cases*
+1. [[Team and Terms]] *- Who's behind the project and what's it made of*
 1. [[Setup]] *- Getting set up, plugin installation, configuration, first steps*
 1. [[Machine Learning]] *- Brief info on the ML systems available with Interact ML and what they do*
 1. [[Model Types]] *- Models available, specific behaviour and use*
