@@ -8,7 +8,7 @@ Training is the process by which the algorithm a model uses builds its internal 
 
 To train a model you use the **Teach The Machine** blueprint node with both the Model and the Training Set objects plugged into it (or directly selected in the node input drop-down UI).
 
-<table><tr><td align="center">[[images/ui/Example_ModelVariable.png]]<br>Hooking up a Model asset variable</td><td align="center">[[images/ui/Example_ModelConstant.png]]<br>Setting a specific Model asset</td></tr></table>
+<table><tr><td align="center">[[images/ui/Example_ModelVariable.png]]<br>Hooking up Model and Training Set asset variables</td><td align="center">[[images/ui/Example_ModelConstant.png]]<br>Setting specific Model or Training Set asset</td></tr></table>
 
 >See [[Asset Types]] for information on Model and Training Set assets 👉
 
