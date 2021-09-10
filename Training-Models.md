@@ -54,6 +54,25 @@ The Model asset will be marked as modified and mean that it shows up as unsaved 
 
 >See [[Your Data]] for information how how/where the trained model data is stored 👉
 
+# Background Training
+
+Training can be run asynchronously as a background task to frees up the engine to continue operating and avoid any stalls or stuttering of your application. Depending on the type of model, the amount of training data, and the number of output values, some training tasks can take several seconds to complete.
+
+>See [[Model Types]] for performance information 👉
+
+To avoid this, a training node can be switched to *Background Operation* in the details panel for the node.
+
+[[images/ui/Example_TrainingInBackground.png]]
+
+This changes the nodes outputs slightly, adding two new pins.
+
+* [[images/icons/Pin_Bool.png]] Training - True during the background training process
+* [[images/icons/Pin_Exec.png]] Completed - Executes once when training finished
+
+These can be hooked up to provide feedback to the user or trigger a sequence of events that follow training.
+
+[[images/ui/Example_TrainingAsyncOutputs.png]]
 
 
-
+----
+👈 [[Recording Examples]] | 🏠 [[Home]] | [[Running Models]] 👉
