@@ -75,6 +75,8 @@ By default a model has a simple numerical output, but if it has been trained on 
 
 >See [[Labels]] for more on composite outputs 👉
 
+>💡 It is important that the Run node Output pin type matches the Recording node Expected Output pin type for the Training Set the Model was trained on. If they don't, unpredictable results or failure to do anything will result. Check the Unreal Output Log window for any relevant error messages to help diagnose such an issue.
+
 ## Output Values
 
 The output values can be used to drive a variety of things, here are some examples for the simple numerical and composite label types:
