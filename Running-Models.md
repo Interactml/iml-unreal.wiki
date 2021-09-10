@@ -71,11 +71,37 @@ When a model has run, the result of the recognition process is presented at the 
 
 By default a model has a simple numerical output, but if it has been trained on data with a composite output type, the Machine Learning Robot node needs it's output type to be set to the matching Label type definition.
 
+🔨TODO: show setting of output type UI
+
 >See [[Labels]] for more on composite outputs 👉
+
+## Output Values
+
+The output values can be used to drive a variety of things, here are some examples for the simple numerical and composite label types:
 
 🔨TODO: show simple and composite outputs driving things
 
-## Output Interpolation
+>💡 For Regression, numerical output types are interpolated and produce a continuous range of values. This can be useful in conjunction with the composite Label definitions and Label Tables for driving all sorts of objects and systems directly. See [[Labels]] for more info 👉
 
+# Background Running
 
+Models can be run asynchronously as a background task to free up the engine to continue operating and avoid any stalls or stuttering of your application. Depending on the type of model, the complexity of its training, and the number of output values, some model runs can take a bunch of milliseconds to complete.
+
+>See [[Model Types]] for performance information 👉
+
+To avoid this, a run node can be switched to *Background Operation* in the details panel for the node.
+
+[[images/ui/Example_RunInBackground.png]]
+
+This changes the nodes outputs slightly, adding two new pins.
+
+* **Running** [[images/ui/Pin_Bool.png]] - Is the model currently running? (true whilst run ongoing in the background)
+* **Completed** [[images/ui/Pin_Exec.png]] - Execution output that is fired for one tick after the run has completed
+
+These can be hooked up to provide feedback to the user or trigger a sequence of events that follow a new output value becoming available.
+
+[[images/ui/Example_RunAsyncOutputs.png]]
+
+----
+👈 [[Training Models]] | 🏠 [[Home]] | [[Training Set]] 👉
 
