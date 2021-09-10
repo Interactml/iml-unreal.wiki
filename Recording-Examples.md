@@ -4,7 +4,7 @@ Examples serve as the teaching material a model uses to learn to associate input
 
 ## Training Set
 
-To record examples into a training set asset you use the Example Recorder node with the target Training Set asset plugged into it (or selected in the pin drop-down UI).
+To record examples into a training set asset you use the **Example Recorder** node with the target Training Set asset plugged into it (or selected in the pin drop-down UI).
 
 <table><tr><td align="center">[[images/ui/Example_TrainingSetVariable.png]]<br>Hooking up a Training Set asset variable</td><td align="center">[[images/ui/Example_TrainingSetConstant.png]]<br>Setting a specific Training Set asset</td></tr></table>
 
