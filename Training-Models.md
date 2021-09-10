@@ -8,7 +8,7 @@ Training is the process by which the algorithm a model uses builds its internal 
 
 To train a model you use the **Teach The Machine** blueprint node with both the Model and the Training Set objects plugged into it (or directly selected in the node input drop-down UI).
 
-🔨TODO: screenshot of training set node
+<table><tr><td align="center">[[images/ui/Example_ModelVariable.png]]<br>Hooking up a Model asset variable</td><td align="center">[[images/ui/Example_ModelConstant.png]]<br>Setting a specific Model asset</td></tr></table>
 
 >See [[Asset Types]] for information on Model and Training Set assets 👉
 
@@ -24,7 +24,7 @@ The training process is a bit more straightforward than the recording process, i
 
 The train input can be bound to a controller button or key using standard Blueprint nodes. A simple example might look like this:
 
-🔨TODO: how to trigger the training node input
+[[images/ui/Example_TrainingButtonInput.png]]
 
 Train is a simple Boolean trigger input, activating when the value transitions from false to true ('rising edge' trigger).
 
@@ -44,7 +44,7 @@ The *Teach The Machine* node has a *Trained* output pin that reflects the curren
 
 You might use this to display a 'trained'/'not trained' indicator in your scene to provide feedback on the current state of the model.
 
-🔨TODO: example of teach the machine output driving an indicator
+[[images/ui/Example_TrainingStatusText.png]]
 
 ## Data
 
