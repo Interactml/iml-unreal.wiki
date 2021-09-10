@@ -2,7 +2,7 @@
 
 Training is the process by which the algorithm a model uses builds its internal data structures needed to be able to associate all the examples it is given with the output values each is expected to correlate to.
 
->🤖 Untrained Model + 📚 Examples + 🎚️ Expected Outputs --> 🧠 Trained Model
+>🗑️ Untrained Model + 📚 Examples + 🎚️ Expected Outputs --> 🧠 Trained Model
 
 ## Training Node
 
