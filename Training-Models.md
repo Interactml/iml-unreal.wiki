@@ -18,7 +18,7 @@ To train a model you use the **Teach The Machine** blueprint node with both the 
 
 Training is normally something done separately to actually running a model since it's effectively part of the configuration of your application rather than the running of it which is the 'normal operation' phase.  Of course, you *can* build applications that feature recording and training as part of their functionality if you want to as well.
 
-The training process is a bit more straightforward than the recording process, in that it just requires a single input triggering when there are new example data for the model to learn from. This is usually going to be done in response to input from the user and will require some more boilerplate script to hook it up. Brief examples of how this is done are provided below but it is beyond the scope of this documentation to describe a more sophisticated and flexible input system, but the provided [[Demo Project]] uses such systems and you can learn from and reuse those as you see fit.
+The training process is similar in complexity to the recording process, in that a single input needs to be triggered when there are new example data for the model to learn from and the model can be reset by triggering a second input. This is usually going to be done in response to input from the user and will require some more boilerplate script to hook it up. Brief examples of how this is done are provided below but it is beyond the scope of this documentation to describe a more sophisticated and flexible input system, but the provided [[Demo Project]] uses such systems and you can learn from and reuse those as you see fit.
 
 ## Training The Model
 
