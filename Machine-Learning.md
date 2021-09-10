@@ -6,7 +6,7 @@ Machine learning is the application of computers to learning and recognition tas
 
 A machine learning model is the embodyment of a particular algorithm or process for performing a recognition operation. This usually means a system that can learn to associate a set of inputs with an expected output such that it can later recognise inputs and predict a suitable output in response.
 
-**Training** : 🤖 Untrained Model + 📚 Example Values + 🎚️ Expected Outputs --> 🧠 Trained Model
+**Training** : 🗑️ Untrained Model + 📚 Example Values + 🎚️ Expected Outputs --> 🧠 Trained Model
 
 **Running** : 🧠 Trained Model + 🕹️ Input Values --> 🎚️ Predicted Outputs
 
