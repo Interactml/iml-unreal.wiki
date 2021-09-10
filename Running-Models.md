@@ -34,20 +34,48 @@ Running a model can be user triggered but would normally run based on some scrip
 
 ## Continuous Run
 
-The simplest form of this is just to set the [[images/ui/Pin_Bool.png]]**Run** input of the node true permanently. This means it will always run and be continuously evaluating the input parameters to produce output values.  This applies to Classification and Regression models types only.
+> **Applies To:** Classification and Regression models only.
+
+The simplest form of this is just to set the [[images/ui/Pin_Bool.png]]**Run** input of the node true permanently. This means it will always run and be continuously evaluating the input parameters to produce output values.
 
 🔨TODO: continuous running
 
 ## Triggered Run
 
+> **Applies To:** All model types.
+
 A more advanced form of running is to only run in response to an event, the simplest example of which would be the user pressing a button or key.
 
 🔨TODO: key triggered run
 
+For Classification and Regression models this would run continuously whilst the key is held down. For Dynamic Timewarp input parameters are accumulated while the key is down and the model run on them when the key is released.
 You might also run the model when some in-world criteria is met such as the user moving into a trigger zone or perhaps on a timer.
 
 ## Burst Run
 
+> **Applies To:** Dynamic Timewarp model only.
+
 For the Dynamic Timewarp model, a series of input parameters is needed. A series is recorded whilst the **Run** input is true and the accumulated values are fed into the model to produce an output only when the **Run** input returns to false. This is matched against the trained series of parameters to find one that resembles the way the parameters changed over time. Once the recognition phase of the run has completed, a new output is present at the Output pin.
+
+🔨TODO: timing diagram of the DTW run operation
+
+This could be triggered from a button press, but it's likely that more complicated logic will be required to decide when to start/stop recording ready for the model to run. The **DynamicTimewarp_Gesture** level in the [[Demo Project]] does this based on the mouse button being pressed, mouse movement, and a small delay to allow for multiple strokes within a single gesture.
+
+🔨TODO: gesture demo tracking graph?
+
+# Results
+
+When a model has run, the result of the recognition process is presented at the Output pin:
+
+## Output Type
+
+By default a model has a simple numerical output, but if it has been trained on data with a composite output type, the Machine Learning Robot node needs it's output type to be set to the matching Label type definition.
+
+>See [[Labels]] for more on composite outputs 👉
+
+🔨TODO: show simple and composite outputs driving things
+
+## Output Interpolation
+
 
 
