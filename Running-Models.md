@@ -92,7 +92,7 @@ Models can be run asynchronously as a background task to free up the engine to c
 
 To avoid this, a run node can be switched to *Background Operation* in the details panel for the node.
 
-[[images/ui/Example_RunInBackground.png]]
+[[images/ui/Example_RunningInBackground.png]]
 
 This changes the nodes outputs slightly, adding two new pins.
 
@@ -101,7 +101,7 @@ This changes the nodes outputs slightly, adding two new pins.
 
 These can be hooked up to provide feedback to the user or trigger a sequence of events that follow a new output value becoming available.
 
-[[images/ui/Example_RunAsyncOutputs.png]]
+[[images/ui/Example_RunningAsyncOutputs.png]]
 
 ----
 👈 [[Training Models]] | 🏠 [[Home]] | [[Training Set]] 👉
