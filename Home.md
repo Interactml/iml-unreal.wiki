@@ -4,7 +4,7 @@
 
 InteractML brings machine learning visual scripting to Unreal, empowering creators to develop novel gameplay mechanics, visual experiences, and control schemes without writing code. You can create machine learning models by joining Blueprint nodes together, feeding them from any available parameters, and then using the outputs to drive any in-engine systems or effects you like.
 
-# Contents
+**Contents**
 
 1. [[Introduction]] *- About the project, the plugin, and some typical use cases*
 1. [[Team and Terms]] *- Who's behind the project and what's it made of*
