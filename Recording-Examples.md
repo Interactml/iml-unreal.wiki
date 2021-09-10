@@ -2,7 +2,7 @@
 
 Examples serve as the teaching material a model uses to learn to associate inputs with outputs. A Training Set is built up by recording a number of examples, each associating one or more sets of input parameters with an expected output value (or values).
 
-## Training Set Node
+## Training Set
 
 To record examples into a training set asset you use the Example Recorder node with the target Training Set asset plugged into it (or selected in the pin drop-down UI).
 
