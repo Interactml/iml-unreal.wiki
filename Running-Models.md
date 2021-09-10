@@ -14,4 +14,11 @@ To run a Model you use the Machine Learning Robot blueprint node with the requir
 
 >See [[Model Types]] to find out about the models available 👉
 
+## Parameters
+
+Just like when [[Recording Examples]], input parameters are provided in the form of a structure type (called "InteractMLParameters") and can be built using the "Collect All The Things!" Blueprint node from a variety of input data types (int, float, bool, vector, etc.).
+
+[[images/ui/Example_RunningParameterInputs.png]]
+
+>See [[Collecting Parameters]] to learn about sourcing parameter values 👉
 
