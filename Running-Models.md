@@ -81,8 +81,10 @@ By default a model has a simple numerical output, but if it has been trained on 
 
 The output values can be used to drive a variety of things, here are some examples for the simple numerical and composite label types:
 
-[[images/ui/Example_RunningOutputSimple.png]]
-[[images/ui/Example_RunningOutputComposite.png]]
+<table>
+<tr><td align="center">[[images/ui/Example_RunningOutputSimple.png]]<br>Simple numerical output driving a text display</td></tr><tr></tr>
+<tr><td align="center">[[images/ui/Example_RunningOutputComposite.png]]<br>Composite label output driving the colour of a light</td></tr>
+</table>
 
 >💡 For Regression, numerical output types are interpolated and produce a continuous range of values. This can be useful in conjunction with the composite Label definitions and Label Tables for driving all sorts of objects and systems directly. See [[Labels]] for more info 👉
 
