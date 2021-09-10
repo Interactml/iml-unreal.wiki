@@ -38,7 +38,7 @@ Running a model can be user triggered but would normally run based on some scrip
 
 The simplest form of this is just to set the [[images/ui/Pin_Bool.png]]**Run** input of the node true permanently. This means it will always run and be continuously evaluating the input parameters to produce output values.
 
-🔨TODO: continuous running
+[[images/ui/Example_RunningContinuous.png]]
 
 ## Triggered Run
 
@@ -46,7 +46,7 @@ The simplest form of this is just to set the [[images/ui/Pin_Bool.png]]**Run** i
 
 A more advanced form of running is to only run in response to an event, the simplest example of which would be the user pressing a button or key.
 
-🔨TODO: key triggered run
+[[images/ui/Example_RunningTriggered.png]]
 
 For Classification and Regression models this would run continuously whilst the key is held down. For Dynamic Timewarp input parameters are accumulated while the key is down and the model run on them when the key is released.
 You might also run the model when some in-world criteria is met such as the user moving into a trigger zone or perhaps on a timer.
@@ -61,7 +61,7 @@ For the Dynamic Timewarp model, a series of input parameters is needed. A series
 
 This could be triggered from a button press, but it's likely that more complicated logic will be required to decide when to start/stop recording ready for the model to run. The **DynamicTimewarp_Gesture** level in the [[Demo Project]] does this based on the mouse button being pressed, mouse movement, and a small delay to allow for multiple strokes within a single gesture.
 
-🔨TODO: gesture demo tracking graph?
+[[images/ui/Example_RunningBurst_Gesture.png]]
 
 # Results
 
@@ -71,7 +71,7 @@ When a model has run, the result of the recognition process is presented at the 
 
 By default a model has a simple numerical output, but if it has been trained on data with a composite output type, the Machine Learning Robot node needs it's output type to be set to the matching Label type definition.
 
-🔨TODO: show setting of output type UI
+[[images/ui/Example_RunningOutputType.png]]
 
 >See [[Labels]] for more on composite outputs 👉
 
@@ -79,7 +79,8 @@ By default a model has a simple numerical output, but if it has been trained on 
 
 The output values can be used to drive a variety of things, here are some examples for the simple numerical and composite label types:
 
-🔨TODO: show simple and composite outputs driving things
+[[images/ui/Example_RunningOutputSimple.png]]
+[[images/ui/Example_RunningOutputComposite.png]]
 
 >💡 For Regression, numerical output types are interpolated and produce a continuous range of values. This can be useful in conjunction with the composite Label definitions and Label Tables for driving all sorts of objects and systems directly. See [[Labels]] for more info 👉
 
