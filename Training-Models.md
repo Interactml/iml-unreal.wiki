@@ -56,7 +56,7 @@ The Model asset will be marked as modified and mean that it shows up as unsaved 
 
 # Background Training
 
-Training can be run asynchronously as a background task to frees up the engine to continue operating and avoid any stalls or stuttering of your application. Depending on the type of model, the amount of training data, and the number of output values, some training tasks can take several seconds to complete.
+Training can be run asynchronously as a background task to free up the engine to continue operating and avoid any stalls or stuttering of your application. Depending on the type of model, the amount of training data, and the number of output values, some training tasks can take several seconds to complete.
 
 >See [[Model Types]] for performance information 👉
 
