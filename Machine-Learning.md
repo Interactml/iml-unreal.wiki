@@ -14,7 +14,21 @@ A machine learning model is the embodyment of a particular algorithm or process 
 
 A corpus of examples are needed to train a model, this will effectively be a table of input parameters and the desired output values that are to be associated with them.
 
-🔨ADD: Table of Input/Output examples, e.g. room locations -> light switches
+Here is an example training set; a list of positions around a house and the associated light states that are needed to see by in the various rooms. Examples are included that produce overlaps in the lighting for locations on the threshold of each room.
+
+| 🏠 Person Location | Hall 💡 | Kitchen 💡 | Dining Area 💡 | Livingroom 💡 |
+|--------------------|---------|------------|----------------|---------------|
+| 1,1 (Hall)         | 🟡On    | ⚫Off     | ⚫Off          | ⚫Off        |
+| 1,2 (Hall)         | 🟡On    | 🟡On      | ⚫Off          | ⚫Off        |
+| 1,3 (Kitchen)      | ⚫Off   | 🟡On      | ⚫Off          | ⚫Off        |
+| 2,4 (Kitchen)      | ⚫Off   | 🟡On      | ⚫Off          | ⚫Off        |
+| 3,4 (Kitchen)      | ⚫Off   | 🟡On      | 🟡On           | ⚫Off        |
+| 4,3 (Dining Area)  | ⚫Off   | ⚫Off     | 🟡On           | ⚫Off        |
+| 2,3 (Kitchen)      | ⚫Off   | 🟡On      | 🟡On           | ⚫Off        |
+| 1,2 (Hall)         | 🟡On    | 🟡On      | ⚫Off          | ⚫Off        |
+| 3,2 (Livingroom)   | 🟡On    | ⚫Off     | ⚫Off          | 🟡On         |
+| 4,1 (Livingroom)   | ⚫Off   | ⚫Off     | ⚫Off          | 🟡On         |
+| 2,1 (Livingroom)   | ⚫Off   | ⚫Off     | ⚫Off          | 🟡On         |
 
 These need to be recorded into a training set ready for training, and can be added to later for retraining on more information.  Generally, the more examples, the better the results (but this *may* incur performance cost).
 
