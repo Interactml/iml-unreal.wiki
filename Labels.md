@@ -110,7 +110,7 @@ Such a table is defined by creating a Label Table asset type (based on the exist
 
 Create a Label Table in your project using the InteractML section of the Content Browser context menu. When you do this you are prompted for the Label Type you want your table to be built for.
 
-[[images/ui/Interface_LabelTableType.png]]
+[[images/ui/Example_LabelTableCreation.png]]
 
 >See [[Asset Types]] for more information on asset types 👉
 
@@ -141,6 +141,12 @@ Here an index (perhaps from some selection UI) is used to lookup a table row (by
 >💡 The values are recorded as a snapshot and so won't be affected by changes to the source Label Table entries if you edit them later. However, this may end up confusing matters because the values you obtain out of the model running them won't match the expected values in the table.
 
 >See [[Recording Examples]] for more on this 👉
+
+## Advanced Table Use
+
+The ability to have structures of structures within a label type is very powerful. Combine this with Regression models which interpolate their output values and you open up all sorts of possibilities.
+
+> See the **RegressionDemo_LightShow** demo in the [[Demo Project]] for examples of this in action 👉
 
 ----
 👈 [[Training Set]] | 🏠 [[Home]] | [[Your Data]] 👉
