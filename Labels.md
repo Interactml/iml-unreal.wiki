@@ -45,11 +45,42 @@ New label fields can be added/removed/edited here using the standard [Unreal Blu
 
 ## Working with Composite Labels
 
+Labels (like Structure types) in Blueprints are represented as a single pin/wire type but they can be expanded out to their component elements in a variety of ways.
+
+### Making Label Values
+
+When recording examples you will need to construct label values to feed into the Example Recorder node so they can be associated with the input parameters. This can either be done using the provided Make node:
+
+1. Drag away the input pin
+1. Select the provided Make*** entry in the popup
+1. Connect to the inputs of the new Make node
+
 [[images/ui/Example_MakeLabelStruct.png]]
+
+Alternately you can split the input pin directly on the Example Recorder Node:
+
+1. Right click on the Expected Output pin
+1. Select the "Split Struct Pin" option
+1. Connect directly to the individual structure pins on the node
+
+[[images/ui/Example_SplitLabelStruct.png]]
+
+### Using Label Values
+
+When you are running a model and need to use the composite label Output pin you can access the individual elements in a similar way.
+Either use the provided Break node:
+
+1. Drag away the output pin
+1. Select the provided Break*** entry in the popup
+1. Connect to the outputs of the new Break node
 
 [[images/ui/Example_BreakLabelStruct.png]]
 
-[[images/ui/Example_SplitLabelStruct.png]]
+Alternately you can split the input pin directly on the Machine Learning Robot Node:
+
+1. Right click on the Output pin
+1. Select the "Split Struct Pin" option
+1. Connect directly to the individual structure pins on the node
 
 [[images/ui/Example_SplitLabelStruct2.png]]
 
