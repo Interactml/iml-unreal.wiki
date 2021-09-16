@@ -31,7 +31,7 @@ Double-click on a Label Type asset to open the custom editing window.
 
 >💡 This is actually based on the built-in [Blueprint Structure asset type](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Blueprints/UserGuide/Variables/Structs/) and uses the same editing UI.
 
-Here is an example showing three fields:
+Here is an example showing three variables:
 
 1. Number - *An integer value*
 2. Coordinate - *A 2D Vector (floating point) value*
@@ -39,9 +39,19 @@ Here is an example showing three fields:
 
 [[images/ui/Interface_LabelTypePanel.png]]
 
-New label fields can be added/removed/edited here using the standard [Unreal Blueprint Structure editing panel](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Blueprints/UserGuide/Variables/Structs/#usingcustomstructs).
+New label variables can be added/removed/edited here using the standard [Unreal Blueprint Structure editing panel](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Blueprints/UserGuide/Variables/Structs/#usingcustomstructs).
 
 >⚠️ It is important to mention that editing a Label Type will invalidate any recorded examples or trained models that are using this as an Expected Output or Ouput value.  This will also invalidate Blueprint graphs using it and you will need to update/refresh/rebuild the graph around those nodes and their structure use.
+
+## Supported Types
+
+Label definitions are based on Unreal structure definitions, but, InteractML labels can only support variables with the following data types:
+
+* **Integer** - *All integer type (signed, unsigned, int, short, char, long)*
+* **Real** - *All floating point types (float, double)*
+* **Structures** - *Any structured types that contain compatible variable types, including more structures. (This means types like Colour and 2D Vectors are supported.)*
+* **Text** - *Both the Unreal Text and String types are supported*
+* **Bool** - *Mapped to 0 for false and 1 for true*
 
 ## Working with Composite Labels
 
