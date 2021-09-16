@@ -47,9 +47,8 @@ A real example might be something like this:
 
 `Data/ClassificationDemo_Labels_Model.9BEF612D480BC31DB2840F997CC443E9.classification.model.json`
 
->💡 When adding new (or editing existing) Training Set and Model assets to source control, make sure you add/update the corresponding data file for each one in source control too.
-
-[[images/ui/Example_SourceControlOfDataFiles.png]]
+>💡 When adding new (or editing existing) Training Set and Model assets to source control, make sure you add/update the corresponding data file for each one in source control too. For example, the Classification demo here has new Training Set data:  
+> [[images/ui/Example_SourceControlOfDataFiles.png]]
 
 ## Accessing New Data
 
@@ -59,17 +58,48 @@ If you are providing training and running functionality at run-time in a standal
 
 To use a Training Set data file directly you need to add a **Training Set (External)** Blueprint node to your graph.
 
-[[images/ui/Example_ExternalTrainingSetNode.png]]
+[[images/ui/Example_ExternalTrainingSet.png]]
 
-🔨TODO: IO
+Inputs:
+
+* **Data Path** - *String of path (optional) and filename, without extensions (they are implied), e.g. `Ext/NewExamples1`*
+
+Outputs:
+
+* **Training Set** - *A training set object that can be used with Example Recorder or Teach The Machine nodes*
+* **Has Data?** - *Does the Training Set have any examples in it?*
+
+> See [[Recording Examples]] and [[Training Models]] for more 👉
 
 ### External Model Data
 
 To use a Model data file directly you need to add a **Model (External)** Blueprint node to your graph.
 
-[[images/ui/Example_ExternalModelNode.png]]
+[[images/ui/Example_ExternalModel.png]]
 
-🔨TODO: IO
+Inputs:
+
+* **Data Path** - *String of path (optional) and filename, without extensions (they are implied), e.g. `Ext/NewExamples1`*
+* **Model Type** - *Select the type of model you are expecting in the drop-down box.*
+
+>💡 Changing the Model Type affects the expected file extension of the data file.
+
+Outputs:
+
+* **Model** - *A model object that can be used with Teach The Machine or Machine Learning Robot nodes*
+* **Trained** - *Has the model been trained and can be run?*
+
+> See [[Training Models]] and [[Running Models]] for more 👉
+
+### Save and Load
+
+The temporary Training Set and Model objects that these nodes yield are maintained in memory from any Play-in-Editor sessions like a normal asset, however, as they don't have any actual project asset presence, the save and load process differs from normal slightly.
+
+**Load** is performed when first used or re-used after being discarded (unreferenced and no unsaved data).
+
+**Save** is performed when the currently loaded Level is saved (this is marked dirty by changes to the temp assets as a way of ensuring a save is performed at some point).
+
+>💡 Save can be performed explicitly if desired using the Save function node, for example in a standalone application where there is no editor functionality. See [[Utility Blueprints]] for information 👉
 
 ----
 👈 [[Labels]] | 🏠 [[Home]] | [[Demo Project]] 👉
