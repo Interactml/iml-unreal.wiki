@@ -54,7 +54,7 @@ Editing operations can be un-done with the usual Unreal Editor Undo function (Ct
 
 ## Delete
 
-To delete only certain examples; select one or more in the list and press the Delete button on the toolbar (or press the Delete key).
+To delete only certain examples; select one or more in the list and press the Delete button on the toolbar (or press the Delete key). To select multiple examples hold Shift (range) or Ctrl (individual) while clicking.
 
 [[images/ui/Button_TrainingSetDelete.png]]
 
