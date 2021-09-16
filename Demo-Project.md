@@ -39,11 +39,17 @@ Various demonstrations of the Classification Machine Learning algorithm.
 
 ## Basic Classification
 
+[[images/screens/Demo_Classification_Basic.png]]
+
 ## Using Labels
+
+[[images/screens/Demo_Classification_Labels.png]]
 
 > Relevant documentation: [[Labels]]
 
 ## Virtual Reality Semaphore Trainer
+
+[[images/screens/Demo_Classification_SemaphoreVR.png]]
 
 # Regression Demos
 
@@ -51,7 +57,11 @@ Various demonstrations of the Regression Machine Learning algorithm.
 
 ## Basic Regression
 
+[[images/screens/Demo_Regression_Basic.png]]
+
 ## Coloured Light Show
+
+[[images/screens/Demo_Regression_Lightshow.png]]
 
 > Relevant documentation: [[Labels]]
 
@@ -61,7 +71,11 @@ Various demonstrations of the Dynamic Timewarp Machine Learning algorithm.
 
 ## Basic Dynamic Timewarp
 
+[[images/screens/Demo_DTW_Basic.png]]
+
 ## Gesture Recognition
+
+[[images/screens/Demo_DTW_Gestures.png]]
 
 
 ----
