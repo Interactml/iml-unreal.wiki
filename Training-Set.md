@@ -1,6 +1,10 @@
 # What is a Training Set?
 
-A Training Set holds a collection of examples ([[Collecting Parameters]]) and the Expected Ouputs ([[Labels]]) associated with them.
+A Training Set holds a collection of examples and the Expected Ouputs associated with them.
+
+>See [[Collecting Parameters]] for more on Examples 👉
+
+> See [[Labels]] for more on Expected Outputs 👉
 
 Training Sets are assets you add to your project and are stored in separate data files.
 
