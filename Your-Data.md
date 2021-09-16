@@ -23,12 +23,29 @@ DataPath=../Custom/Data/Path/Relative/To/Content/Directory
 
 The default value for this (if you don't specify it) is `../Data` i.e. a directory alongside the projects `Content` directory called "Data".
 
-## Files
+## Asset Files
 
 Any Unreal managed Training Set or Model assets you add will create a corresponding data file in the DataPath directory refered to above. Once this has happened you are free to move the file and rename the asset as you wish, within reason:
 
 * Moving the data file to a new folder in the hierarchy inside the DataPath directory is fine.
 * Renaming the Asset is fine, the data file will have it's name updated to match.
+
+Files created to back assets have the following naming convention:
+
+`YOUR_ASSET_NAME.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.THE_ASSET_TYPE.json`
+
+YOUR_ASSET_NAME comes from the asset name in Unreal
+XXX... is the 32 hex digit unique ID
+THE_ASSET_TYPE is one of the following depending on the asset type/use of the file:
+
+* `training`
+* `classification.model`
+* `regression.model`
+* `dtw.model`
+
+A real example might be something like this:
+
+`Data/ClassificationDemo_Labels_Model.9BEF612D480BC31DB2840F997CC443E9.classification.model.json`
 
 >💡 When adding new (or editing existing) Training Set and Model assets to source control, make sure you add/update the corresponding data file for each one in source control too.
 
