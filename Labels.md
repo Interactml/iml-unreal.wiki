@@ -19,3 +19,23 @@ The **Example Recorder** and **Machine Learning Robot** nodes have properties to
 
 Composite label types are defined by creating and setting up a [[Label Type]] asset and selecting that in the node properties.
 
+<table><tr>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLLabel_128.png" alt="Label Asset Icon"/><br><strong>Label</strong><br><em>Definition of a composite Label,<br>the type of an Expected Output or Output</em></td>
+</tr></table>
+
+>See [[Asset Types]] for more information on asset types 👉
+
+## Defining Label Types
+
+[[images/ui/Interface_LabelTypePanel.png]]
+
+## Working with Composite Labels
+
+[[images/ui/Example_MakeLabelStruct.png]]
+
+[[images/ui/Example_BreakLabelStruct.png]]
+
+[[images/ui/Example_SplitLabelStruct.png]]
+
+[[images/ui/Example_SplitLabelStruct2.png]]
+
