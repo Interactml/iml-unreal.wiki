@@ -130,3 +130,17 @@ From here you can:
 
 >💡 Each row in a data-table has a name to uniquely identify it. This is required but actually really useful when presenting Expected Output selection to the user. Each row may not be easy to describe if it's just numerical values (for example) so having a name helps.
 
+## Using Label Tables
+
+When recording examples you can look-up rows of the Label Table to provide the Expected Output for an Example Recorder node.
+
+[[images/ui/Example_LabelTableIndexing.png]]
+
+Here an index (perhaps from some selection UI) is used to lookup a table row (by name) and feed the Expected Output to be associated with the current Live Parameters. Each trigger of the Record input will associate the values in the table row with the parameters and store them in the Training Set.
+
+>💡 The values are recorded as a snapshot and so won't be affected by changes to the source Label Table entries if you edit them later. However, this may end up confusing matters because the values you obtain out of the model running them won't match the expected values in the table.
+
+>See [[Recording Examples]] for more on this 👉
+
+----
+👈 [[Training Set]] | 🏠 [[Home]] | [[Your Data]] 👉
