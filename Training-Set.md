@@ -1,6 +1,10 @@
 # What is a Training Set?
 
-A Training Set holds a collection of examples ([[Collecting Parameters]]) and the Expected Ouputs ([[Labels]]) associated with them.
+A Training Set holds a collection of examples and the Expected Ouputs associated with them.
+
+>See [[Collecting Parameters]] for more on Examples 👉
+
+> See [[Labels]] for more on Expected Outputs 👉
 
 Training Sets are assets you add to your project and are stored in separate data files.
 
@@ -18,7 +22,7 @@ Training Sets are used to train a model so it can learn to associate examples wi
 
 The Training Set asset type has a custom view associated with it that can be opened by double-clicking on it.
 
-🔨TODO: pic of training window
+[[images/ui/Interface_TrainingSetPanel.png]]
 
 ## Training Set Properties
 
@@ -50,8 +54,16 @@ Editing operations can be un-done with the usual Unreal Editor Undo function (Ct
 
 ## Delete
 
-To delete only certain examples; select one or more in the list and press the Delete button on the toolbar (or press the Delete key).
+To delete only certain examples; select one or more in the list and press the Delete button on the toolbar (or press the Delete key). To select multiple examples hold Shift (range) or Ctrl (individual) while clicking.
+
+[[images/ui/Button_TrainingSetDelete.png]]
 
 ## Reset
 
 To delete all examples; press the Reset button on the toolbar.
+
+[[images/ui/Button_TrainingSetReset.png]]
+
+
+----
+👈 [[Running Models]] | 🏠 [[Home]] | [[Labels]] 👉
