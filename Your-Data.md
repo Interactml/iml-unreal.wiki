@@ -62,12 +62,12 @@ To use a Training Set data file directly you need to add a **Training Set (Exter
 
 Inputs:
 
-* **Data Path** - *String of path (optional) and filename, without extensions (they are implied), e.g. `Ext/NewExamples1`*
+* [[images/ui/Pin_String.png]] **Data Path** - *String of path (optional) and filename, without extensions (they are implied), e.g. `Ext/NewExamples1`*
 
 Outputs:
 
-* **Training Set** - *A training set object that can be used with Example Recorder or Teach The Machine nodes*
-* **Has Data?** - *Does the Training Set have any examples in it?*
+* **Training Set** [[images/ui/Pin_Object.png]] - *A training set object that can be used with Example Recorder or Teach The Machine nodes*
+* **Has Data?** [[images/ui/Pin_Bool.png]] - *Does the Training Set have any examples in it?*
 
 > See [[Recording Examples]] and [[Training Models]] for more 👉
 
@@ -79,15 +79,15 @@ To use a Model data file directly you need to add a **Model (External)** Bluepri
 
 Inputs:
 
-* **Data Path** - *String of path (optional) and filename, without extensions (they are implied), e.g. `Ext/NewExamples1`*
-* **Model Type** - *Select the type of model you are expecting in the drop-down box.*
+* [[images/ui/Pin_String.png]] **Data Path** - *String of path (optional) and filename, without extensions (they are implied), e.g. `Ext/NewExamples1`*
+* [[images/ui/Pin_Wild.png]] **Model Type** - *Select the type of model you are expecting in the drop-down box.*
 
 >💡 Changing the Model Type affects the expected file extension of the data file.
 
 Outputs:
 
-* **Model** - *A model object that can be used with Teach The Machine or Machine Learning Robot nodes*
-* **Trained** - *Has the model been trained and can be run?*
+* **Model** [[images/ui/Pin_Object.png]] - *A model object that can be used with Teach The Machine or Machine Learning Robot nodes*
+* **Trained?** [[images/ui/Pin_Bool.png]] - *Has the model been trained and can be run?*
 
 > See [[Training Models]] and [[Running Models]] for more 👉
 
