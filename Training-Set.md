@@ -18,6 +18,16 @@ Training Sets are used to train a model so it can learn to associate examples wi
 
 >See [[Training Models]] for mode 👉
 
+## Creation
+
+Training Sets can be created as Unreal assets within your project structure using the Content Browser context menu.
+
+<table><tr>
+<td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLTrainingSet_128.png" alt="Training Set Asset Icon"/><br><strong>Training Set</strong><br><em>Examples a specific model was trained with</em></td>
+</tr></table>
+
+>See [[Asset Types]] for more information on asset types 👉
+
 # Training Set View
 
 The Training Set asset type has a custom view associated with it that can be opened by double-clicking on it.
