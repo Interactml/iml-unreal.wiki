@@ -55,4 +55,4 @@ To use a Model data file directly you need to add a **Model (External)** Bluepri
 🔨TODO: IO
 
 ----
-👈 [[Labels]] | 🏠 [[Home]] | [[Utility Blueprints]] 👉
+👈 [[Labels]] | 🏠 [[Home]] | [[Demo Project]] 👉
