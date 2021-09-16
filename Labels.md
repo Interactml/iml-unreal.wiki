@@ -17,7 +17,7 @@ The **Example Recorder** and **Machine Learning Robot** nodes have properties to
 
 # Composite Labels
 
-Composite label types are defined by creating and setting up a [[Label Type]] asset and selecting that in the node properties.
+Composite label types are defined by creating and setting up a Label asset and selecting that in the node properties.
 
 <table><tr>
 <td align="center"><img src="/Interactml/iml-ue4/wiki/images/icons/InteractMLLabel_128.png" alt="Label Asset Icon"/><br><strong>Label</strong><br><em>Definition of a composite Label,<br>the type of an Expected Output or Output</em></td>
@@ -27,7 +27,21 @@ Composite label types are defined by creating and setting up a [[Label Type]] as
 
 ## Defining Label Types
 
+Double-click on a Label Type asset to open the custom editing window.
+
+>💡 This is actually based on the built-in [Blueprint Structure asset type](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Blueprints/UserGuide/Variables/Structs/) and uses the same editing UI.
+
+Here is an example showing three fields:
+
+1. Number - *An integer value*
+2. Coordinate - *A 2D Vector (floating point) value*
+3. Text - *A text value*
+
 [[images/ui/Interface_LabelTypePanel.png]]
+
+New label fields can be added/removed/edited here using the standard [Unreal Blueprint Structure editing panel](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/Blueprints/UserGuide/Variables/Structs/#usingcustomstructs).
+
+>⚠️ It is important to mention that editing a Label Type will invalidate any recorded examples or trained models that are using this as an Expected Output or Ouput value.  This will also invalidate Blueprint graphs using it and you will need to update/refresh/rebuild the graph around those nodes and their structure use.
 
 ## Working with Composite Labels
 
