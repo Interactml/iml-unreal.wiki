@@ -42,10 +42,11 @@ It's fairly easy to set up a minimal viable use case as follows:
   1. Open the blueprint (by double clicking on it)
 1. Switch to the **Event Graph** tab
 1. Add some extra variables to the Blueprint
+  1. A float variable called "ExpectedOutput"
   1. A Boolean variable called "Recording"
   1. A Boolean variable called "Training"
 1. Ensure you are on the **Event Graph** tab
-1. Add a node graph like the one below (type "InteractML" in the node menu to find the custom nodes).
+1. Add a node graphs like the one below (type "InteractML" in the node menu to find the custom nodes).
 1. Click Save and Compile
 1. Press Play to test it
 
@@ -55,6 +56,17 @@ It's fairly easy to set up a minimal viable use case as follows:
 2. Press '4' and '5' to change the current Expected Output value
 3. Record some more locations with different Outputs (training and running is automatic)
 4. Revisit the recorded locations and the output displayed at the top-left should change
+
+### Graphs
+
+The main Recording, Training, and Running functionality.
+
+[[images/ui/Example_MinimalMachineLearning.png]]
+
+The user interaction functionality.
+
+[[images/ui/Example_MinimalInteraction.png]]
+
 
 # Source
 
