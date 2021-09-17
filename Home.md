@@ -23,3 +23,4 @@ InteractML brings machine learning visual scripting to Unreal, empowering creato
 1. [[Demo Project]] *- Information on all the demos available, what they show, and how they are set up*
 1. [[Utility Blueprints]] *- Details of the demo blueprints, helpers, interaction, state, utility*
 1. [[Technical]] *- Some technical/implementation details, diagrams, and designs*
+1. [[Release Notes]] *- Information on each new build/version of the plugin*
