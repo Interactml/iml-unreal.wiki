@@ -33,17 +33,96 @@ These demos provide useful reference for building your own Machine Learning syst
 
 > Relevant documentation: [[Machine Learning]] | [[Model Types]] | [[Collecting Parameters]] | [[Recording Examples]] | [[Training Models]] | [[Running Models]] | [[Utility Blueprints]]
 
+## Common Features
+
+All demos have a few things in common:
+
+* Three panels are used to provide feedback about the three phases of ML operation: Record, Train, Run (details below)
+* Each panel has the Blueprint scripts to run it and only serve to visualise the state within other objects in the demo.
+* Each panel has specific control help at the bottom, most demos can use Keyboard/Mouse or Gamepad.
+* Each scene also has three solid shapes, these are physical hosts for the Blueprint graphs handling ML operations. Select one and open it's Blueprint graph to see.
+  * Yellow Cylinder - Recording
+  * Blue Cube - Training
+  * Green Cone - Running
+* A spinning FPS indicator is used to illustrate smooth running of each demo.
+
+### The RECORD Panel
+
+* Visualises the example recording state
+* Shows how many examples have been recorded in the form "X of Y"
+  * X is for the current Expected Output
+  * Y is the altogether total
+* Shows the current Expected Output value (can be selected by the user)
+* Shows the Live Parameter inputs used for recording and running
+* Displays the 'hold to activate' indicator use by the Delete functions
+* Shows keyboard/Gamepad/VR control binding help
+
+### The TRAIN Panel
+
+* Visualises the model training state
+* Is the model trained?
+* How long the training took (when background operation is used)
+* The Training Set asset path & name
+* The Model asset path & name
+* Displays the 'hold to activate' indicator use by the Reset functions
+* Shows keyboard/Gamepad/VR control binding help
+
+### The RUN Panel
+
+* Visualises the model run state
+* Shows the actual Output value (when the model is running)
+* Shows keyboard/Gamepad/VR control binding help
+
 # Classification Demos
 
 Various demonstrations of the Classification Machine Learning algorithm.
 
 ## Basic Classification
 
+Shows off the basics of using the Classification model to learn to associate player position (2D) with an output value (integer).
+
 [[images/screens/Demo_Classification_Basic.png]]
+
+### Instructions
+
+* Move around the play area using standard 'First Person' game controls
+* Note the RECORD panel Values field shows your 2D position
+* **Press** the record button to record new examples (associate player position with expected output)
+* **Press** the train button to train the model
+* **Press** the run button to toggle run mode.
+* The RUN panel **continuously** shows the predicted Output values as you move around
+
+### Notes
+
+* 2D position is used as the Live Parameters for the recording and running nodes
+* Every frame the model is re-run with the current player position constantly providing new outputs
 
 ## Using Labels
 
+Shows off using the Classification model to learn to associate player position (2D) with a composite multi-value output.
+
 [[images/screens/Demo_Classification_Labels.png]]
+
+### Instructions
+
+* Move around the play area using standard 'First Person' game controls
+* Note the RECORD panel Values field shows your 2D position
+* Note that RECORD panel shows multiple values as the Expected Output, each of a different type (integet, 2D vector, string)
+* **Press** the record button to record new examples (associate player position with expected output)
+* **Press** the train button to train the model
+* **Press** the run button to toggle run mode.
+* The RUN panel **continuously** shows the predicted Output values as you move around
+
+### Notes
+
+* The Output type has the following types:
+  * Integer - whole numbers, in this example they are 10, 20, 30, etc
+  * 2D Vector - a pair of floating point numbers
+  * String - Shows the ability to use discrete distinct values as outputs
+* The Output is selected as before but this time the 'value' is used as the index into a table of Output values, each with the three variables set to specific values.
+* 2D position is used as the Live Parameters for the recording and running nodes
+* Every frame the model is re-run with the current player position constantly providing new outputs
+* The RUN panel displays the Output value as the same three variable values, not the simple numerical value
 
 > Relevant documentation: [[Labels]]
 
