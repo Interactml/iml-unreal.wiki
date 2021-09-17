@@ -128,7 +128,29 @@ Shows off using the Classification model to learn to associate player position (
 
 ## Virtual Reality Semaphore Trainer
 
+Demonstrates more advanced input source and larger output value set.
+
 [[images/screens/Demo_Classification_SemaphoreVR.png]]
+
+### Instructions
+
+>💡 This demo requires the use of a Virtual Reality headset and controllers.
+
+* Run using the "VR Preview" play mode
+* Familiarise yourself with the scene by looking around
+* Use the stick controls (click them) to move around the play area
+* Find the two flags, pick them up by moving your hand onto the handle and clicking the 'grip' button
+  * NOTE: make sure you get them the right way round (as you look from the centre of the area towards them)
+* Position yourself in-front of the mirror so you can see all of it and the tile in the upper left
+* Press the run button to RUN the model
+* Imitate the silhouettes to perform the semaphore signalling for each letter and the tile should show you what the model recognises
+* You can retrain the model if you like by resetting the examples and re-recording them all again.
+
+### Notes
+
+* You can toggle the in-headset panels using the menu button
+* This has more complicated graphs to handle arm/flag position detection and mapping to suitable input parameter values
+* Normalised direction is used instead of arm angle because angular values are discontinuous at the point they wrap around. This is a problem for machine learning as it means some values are not close to each other even though the angles actually are. Mapping to a vector avoids this by effectively mapping values onto a circle in 2D space.
 
 # Regression Demos
 
@@ -136,7 +158,26 @@ Various demonstrations of the Regression Machine Learning algorithm.
 
 ## Basic Regression
 
+Shows off the basics of using the Regression model to learn to associate player position (2D) with an output value (float).
+
 [[images/screens/Demo_Regression_Basic.png]]
+
+### Instructions
+
+* Move around the play area using standard 'First Person' game controls
+* Note the RECORD panel Values field shows your 2D position
+* **Press** the record button to record new examples (associate player position with expected output)
+* **Press** the train button to train the model
+* **Press** the run button to toggle run mode.
+* The RUN panel **continuously** shows the predicted Output values as you move around
+
+### Notes
+
+* 2D position is used as the Live Parameters for the recording and running nodes
+* Even though the Expected Output is selected as an integer for this demo, it is treated as a floating point value
+* Every frame the model is re-run with the current player position constantly providing new outputs
+* The output values are interpolated to give a 'fuzzy' mapping between player position and output value
+* The output value is being used to drive a material parameter on the large sphere above the panels
 
 ## Coloured Light Show
 
