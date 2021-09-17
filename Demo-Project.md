@@ -181,9 +181,37 @@ Shows off the basics of using the Regression model to learn to associate player 
 
 ## Coloured Light Show
 
+Shows off more advanced use of the Regression model to learn to associate player position (2D) with a complex set of values.
+
 [[images/screens/Demo_Regression_Lightshow.png]]
 
+### Instructions
+
+* Move around the play area using standard 'First Person' game controls
+* Note the RECORD panel Values field shows your 2D position
+* The six spotlights are driven by the Expected Output value when recording and the recognised Output when running.
+* Adjust the Expected Output to see the various preset lighting positions and colours.
+* **Press** the record button to record new examples (associate player position with expected output)
+* **Press** the train button to train the model
+* **Press** the run button to toggle run mode.
+* The RUN panel doesn't show an output value, the complex set of values is visualised using the spotlights
+
+### Notes
+
+* 2D position is used as the Live Parameters for the recording and running nodes
+* Selecting the Expected Output indexes a Label Table of values for controlling all the lights
+* The training process is run in the background because it takes several seconds to run
+* Every frame the model is re-run with the current player position constantly providing new outputs
+* The output values are interpolated to give a 'fuzzy' mapping between player position and output value
+* Each light has two rotations (pitch/yaw) a colour value (RGB) and an intensity value
+* The light control values are stored in a Blueprint Structure
+* The Label definition has 6 variables in it, each is a light control structure
+* The running model interpolates all these values according to where the player is
+* The spotlights perform some smoothing of values to prevent sudden jumps
+
 > Relevant documentation: [[Labels]]
+
+Shows the
 
 # Dynamic Timewarp Demos
 
@@ -191,12 +219,50 @@ Various demonstrations of the Dynamic Timewarp Machine Learning algorithm.
 
 ## Basic Dynamic Timewarp
 
+Shows off the basics of using the Dynamic Timewarp model to learn to associate player movement (2D) with an output value (integer).
+
 [[images/screens/Demo_DTW_Basic.png]]
+
+### Instructions
+
+* Move around the play area using standard 'First Person' game controls
+* Note the RECORD panel Values field shows your 2D position
+* **Hold** the record button to record new examples (associate player movement with expected output)
+* **Press** the train button to train the model
+* **Hold** the run button to record an input movement for the model to try and recognise.
+* The RUN panel shows the predicted Output values once you have completed recording and the model has run
+
+### Notes
+
+* 2D position is used as the Live Parameters for the recording and running nodes
+* This works on a series of positions to describe a movement or gesture
+* The model only runs after recording a new input series has finished
 
 ## Gesture Recognition
 
+Shows off the more advanced use of the Dynamic Timewarp model to learn to associate written gestures (2D) with an output value (integer).
+
 [[images/screens/Demo_DTW_Gestures.png]]
 
+### Instructions
+
+* Write on the white board to record new examples
+* Note the RECORD panel Values field shows your 2D cursor position on the board
+* **Hold** the mouse button to write and record new examples (associate gesture with expected output)
+* **Press** the train button to train the model
+* **Press** the run button to toggle run mode on and off.
+* **Hold** the mouse button to write and record an input gesture for the model to try and recognise.
+* The RUN panel shows the predicted Output value once you have completed the gesture and the model has run
+
+### Notes
+
+* Pen position on the board is normalised -1 to 1 in both X and Y
+* This pen position is used as the Live Parameters for the recording and running nodes
+* This works on a series of positions to describe a gesture
+* The model only runs after recording a new input series has finished
+* The recording graph waits a short time before using the recorded gesture to allow for multi-stroke gestures
+* The demo is trained with numbers from 0 to 9 but only because that matches the Output value (integer), the gesture can take any form you like
+* The gesture recognition is run in the background because it takes several hundred milliseconds to run
 
 ----
 👈 [[Your Data]] | 🏠 [[Home]] | [[Utility Blueprints]] 👉
