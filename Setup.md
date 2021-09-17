@@ -46,7 +46,10 @@ It's fairly easy to set up a minimal viable use case as follows:
   1. A Boolean variable called "Recording"
   1. A Boolean variable called "Training"
 1. Ensure you are on the **Event Graph** tab
-1. Add a node graphs like the one below (type "InteractML" in the node menu to find the custom nodes).
+1. Add a node graphs like the ones shown below (type "InteractML" in the node menu to find the custom nodes)
+1. Set the Training Set input of the Example Recorder node to the Training Set asset you created above
+1. Set the Model and Training Set inputs of the Teach The Machine node to the assets you created above
+1. Set the Model input of the Machine Learning Robot to the Model asset you created above
 1. Click Save and Compile
 1. Press Play to test it
 
@@ -65,8 +68,9 @@ The main Recording, Training, and Running functionality.
 
 The user interaction functionality.
 
-[[images/ui/Example_MinimalInteraction.png]]
+[[images/ui/Example_MinimalInteraction1.png]]
 
+[[images/ui/Example_MinimalInteraction2.png]]
 
 # Source
 
