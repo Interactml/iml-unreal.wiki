@@ -1,6 +1,6 @@
 # Overview
 
-A guide to help you understand the design decisions, the structure, and the operation of the InteractML plugin within Unreal and continue its maintenance and modification in the future.
+A guide to help you understand the design, the structure, and the operation of the InteractML plugin within Unreal and continue its maintenance and modification in the future.
 
 The InteractML plugin is implemented in C++ as a plugin for Unreal Engine. This is split into three modules, handling the run-time operation, the blueprint nodes, and the editor integration.
 
@@ -20,6 +20,12 @@ The InteractML plugin is implemented in C++ as a plugin for Unreal Engine. This 
 
 ## Storage
 
+Model and Training Set objects are backed by JSON data files, these are managed and stored in the same way so it made sense to have a common base for these asset types. This is the `InteractMLStorage` class. It handles the following:
+
+* External storage file path
+* Synchronisation upon datafile or asset changes
+* Loading & Saving of JSON data
+* 
 
 ## Context
 
