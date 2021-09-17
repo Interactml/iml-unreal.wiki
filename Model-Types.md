@@ -11,6 +11,8 @@ There are three types of model available in InteractML (described in more detail
 
 Each model operates in a slightly different way and produces slightly different outputs. It is up to you to decide the best fit for the task you have in mind.  The options are: Sampling Mode (single or series) and Output Generation (discrete or continuous).
 
+[[images/diagrams/Diagram_ModelInputOutputComparison.png]]
+
 We also consider operational costs for each model, typically these are all fast, but there are always some conditions under which they can be slow and need to be used asynchoronously to avoid performance issues in some realtime applications. It's always possible to overload any software system.
 
 Any additional notes or considerations are included to help you decide.
