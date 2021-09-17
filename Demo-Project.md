@@ -270,9 +270,11 @@ Several helper blueprints were created to make implementing the demonstration le
 
 The main aim of them is to keep all the boiler-plate scripting needed to run the demos nicely away from the actual machine learning graphs that are the heart of each demo. Hopefully this makes things clearer and that you can re-use them in your own projects or just used as reference.
 
-## Player Controller
+## Player Character
 
-A fairly simple implementation of a FPS movement controller, largely responsible for taking controller input and applying movement and trigger events to the player and the interaction controller.
+>📁 Asset location: `/Demos/Assets/Blueprints/DemoCharacter.uasset`
+
+A fairly simple implementation of a FPS movement control, largely responsible for taking controller input and applying movement and trigger events to the player and the interaction controller.
 
 * Player Look - Camera direction
 * Player Movement - Wandering around the play area
@@ -280,6 +282,8 @@ A fairly simple implementation of a FPS movement controller, largely responsible
 * Record/Train/Run - Forwards the bound input events to run the demo
 
 ## Demo Interaction Handler
+
+>📁 Asset location: `/Demos/Assets/Blueprints/DemoInteractionHandler.uasset`
 
 A drop-in component designed to be added to the Player Controller that performs various functions:
 
@@ -291,6 +295,8 @@ A drop-in component designed to be added to the Player Controller that performs 
 * Updates interaction state (see below)
 
 ## Demo Interaction State
+
+>📁 Asset location: `/Demos/Assets/Blueprints/DemoInteractionState.uasset`
 
 The ongoing state of the interaction system is stored in the DemoInteractionState component which is designed to be dropped into the Game World object to serve as a central location for coordination of recording/training/running operations. This is driven by the DemoInteractionHandler, queried by the various Record, Train, and Run scripts used in the demo levels, and monitored by the UI panels present in the scenes.
 
