@@ -40,13 +40,9 @@ The time to train may be very short, but for some example/model combinations may
 
 Once trained, the model stores all the information it needs to perform the recognition task it has learned and can run independantely of the training set data.
 
-🔨ADD: Data flow style diagram of training
-
 # Using The Trained Model
 
 A trained model can be loaded and fed input values as either a continuous process or as needed (depending on the type of inputs).  As long as it is running it will produce predictions of what the input values best represent via the output values it has been taught.
-
-🔨ADD: Data flow style diagram of running
 
 # A Machine Learning System
 
