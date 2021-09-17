@@ -264,5 +264,37 @@ Shows off the more advanced use of the Dynamic Timewarp model to learn to associ
 * The demo is trained with numbers from 0 to 9 but only because that matches the Output value (integer), the gesture can take any form you like
 * The gesture recognition is run in the background because it takes several hundred milliseconds to run
 
+# Helper Blueprints
+
+Several helper blueprints were created to make implementing the demonstration levels easier. These manage the user inputs, the different states the interactions can be in, various descriptive text fields and audio-visual feedback methods, and the display of this information in the UI.
+
+The main aim of them is to keep all the boiler-plate scripting needed to run the demos nicely away from the actual machine learning graphs that are the heart of each demo. Hopefully this makes things clearer and that you can re-use them in your own projects or just used as reference.
+
+## Player Controller
+
+A fairly simple implementation of a FPS movement controller, largely responsible for taking controller input and applying movement and trigger events to the player and the interaction controller.
+
+* Player Look - Camera direction
+* Player Movement - Wandering around the play area
+* HUD toggle - Show/hide the VR in-headset UI panels
+* Record/Train/Run - Forwards the bound input events to run the demo
+
+## Demo Interaction Handler
+
+A drop-in component designed to be added to the Player Controller that performs various functions:
+
+* Provides functions to be triggered by inputs events - e.g. Begin Record, End Delete, Change Expected Output
+* Handles Continuous vs Single recording mode.
+* Triggers various interaction sound cues
+* Handles delete and reset delay, and provides progress value
+* Measures training and running durations
+* Updates interaction state (see below)
+
+## Demo Interaction State
+
+The ongoing state of the interaction system is stored in the DemoInteractionState component which is designed to be dropped into the Game World object to serve as a central location for coordination of recording/training/running operations. This is driven by the DemoInteractionHandler, queried by the various Record, Train, and Run scripts used in the demo levels, and monitored by the UI panels present in the scenes.
+
+It largely consists of variables holding the on/off state to drive the nodes as well as progress, timing, textual, and counter information. There are functions for updates and process used in a couple of places too.
+
 ----
 👈 [[Your Data]] | 🏠 [[Home]] | [[Utility Blueprints]] 👉
