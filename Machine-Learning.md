@@ -48,6 +48,11 @@ A trained model can be loaded and fed input values as either a continuous proces
 
 🔨ADD: Data flow style diagram of running
 
+# A Machine Learning System
+
+The above objects and processes all combine to form a machine learning *system* with live parameter data flowing in and results flowing out.
+
+[[images/diagrams/Diagram_MachineLearningFlow.png]]
 
 
 ----
