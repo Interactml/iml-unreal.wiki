@@ -57,7 +57,7 @@ You might also run the model when some in-world criteria is met such as the user
 
 For the Dynamic Timewarp model, a series of input parameters is needed. A series is recorded whilst the **Run** input is true and the accumulated values are fed into the model to produce an output only when the **Run** input returns to false. This is matched against the trained series of parameters to find one that resembles the way the parameters changed over time. Once the recognition phase of the run has completed, a new output is present at the Output pin.
 
-🔨TODO: timing diagram of the DTW run operation
+[[images/diagrams/Diagram_DynamicTimewarpTiming.png]]
 
 This could be triggered from a button press, but it's likely that more complicated logic will be required to decide when to start/stop recording ready for the model to run. The **DynamicTimewarp_Gesture** level in the [[Demo Project]] does this based on the mouse button being pressed, mouse movement, and a small delay to allow for multiple strokes within a single gesture.
 
