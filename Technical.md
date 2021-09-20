@@ -14,7 +14,7 @@ Unreal plug-in modules live in a Plugins folder within your Unreal Project, e.g.
 1. To use the demo project to develop/maintain the plugin you will need to *temporarily* convert it back to a C++ enabled project (Add Class in editor).
 1. You can't develop the plugin against a version of Unreal Engine that you have the released plugin installed so you will need to *temporarily* remove it or work against a (later) that doesn't have it installed.
 
-🔨TODO: In the future we may split the demo part of the project away from the plugin development part, as a separate repository.
+>💡 In the future we may split the demo part of the project away from the plugin development part, as a separate repository.
 
 ## Building
 
