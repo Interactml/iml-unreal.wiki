@@ -18,8 +18,90 @@ Unreal plug-in modules live in a Plugins folder within your Unreal Project, e.g.
 
 ## Building
 
-You need to build the plugin in the context of a C++ enabled project , you need to 
+You need to build the plugin in the context of a C++ enabled project, to do this:
 
+1. Right click on the project file (e.g. `InteractMLUE.uproject`) and select *Generate Visual Studio project files*
+1. Right click on the generated `InteractMLUE.sln` file and select **Open with** --> **Microsoft Visual Studio 2019**
+1. Select the build configuration you need (see table below)
+1. Select *Build --> Rebuild Solution**
+
+This will build any project code (`/Source`) and results in EXE and DLL output to the `/Binaries` folder, as well as the plugin itself with its module DLL files output to the `/Plugins/InteractML/Binaries` folder.
+
+## Launching Unreal
+
+The project can be launched/opened in the Unreal Editor in several ways:
+
+1. Select Debug → Start Debugging in Visual Studio.
+1. Press F5 in Visual Studio.
+1. Double click on the InteractMLUE.uproject file. NOTE: This only works as expected if you have built the `Development Editor|Win64` configuration and target.
+
+## Build Configurations
+
+| | Name               | Modules | Optimisation       | Debug Info. | Purpose     |
+|-|--------------------|---------|--------------------|-------------|-------------|
+| | DebugGame          | Runtime | Unoptimised (slow) | Yes         | Application |
+| | DebugGame Editor   | All     | Unoptimised (slow) | Yes         | Editor      |
+| | Development        | Runtime | Optimised          | Yes         | Application |
+|*| Development Editor | All     | Optimised          | Yes         | Editor      |
+| | Shipping           | Runtime | Optimised          | No          | Application |
+
+> \* This the configuration you usually want
+
+## Build Targets
+
+The following build configurations are available from an Unreal project solution (by default, building on Windows):
+
+| | Name   | OS      | Architecture | Notes                                                                       |
+|-|--------|---------|--------------|-----------------------------------------------------------------------------|
+| | Win32* | Windows | 32 bits      | Only for standalone applications that need to target older Windows systems. |
+|*| Win64  | Windows | 64 bits      | Normal target. Editor only works on 64 bit.                                 |
+
+> \* This is the target you usually want
+
+> ⚠️ Win32 is no-longer supported as-of UE 5.0 so it’s been dropped from InteractML altogether for now. We could add support it for the 4.x versions back in but it requires slightly fiddly `InteractML.Build.cs` and `package_plugin.cmd` changes (left as an exercise for the reader).
+
+## Building RapidLib
+
+The RapidLib Machine Learning library is built separately from the project and plugin. This is because the resulting .lib files need to be shipped with the plugin source code in order to be able to build that independently of RapidLib source. This is largely for convenience, but it means: a) you don’t have to ship the RapidLib source with the plugin, and b) it may be tricky to get RapidLib building within the InteractML project (build settings/warning levels/defines).
+
+Normally you don’t need to build RapidLib as the libraries are pre-built and checked in with the plugin source code (in `\Plugins\InteractML\Source\3rdParty\RapidLib\lib`). To build RapidLib there is a separate Visual Studio solution file within the plugin.
+
+1. Navigate to and open the solution in Visual Studio 2019 `\Plugins\InteractML\Source\3rdParty\RapidLib\vs2019\RapidLib.sln`
+1. Select **Build → Batch Build**
+1. Tick all four configurations (or Select All)
+1. Click Rebuild
+1. Check all completed successfully and the four .lib files are updated
+1. Build the main project to check it’s working fully
+1. Submit the changed .lib files to source control
+
+>💡 The Debug builds are linked against the Release C Runtime because Unreal doesn’t use the Debug CRT in Debug builds (perf). It is still un-optimised to help debugging.  See InteractMLUE.Build.cs for details of how the RapidLib version is selected.
+
+>💡 The original RapidLib source has it's own build setup (cmake based) but we have a custom build because some of the build settings need to be set up differently to operate correctly with Unreal.
+
+## Building Standalone Application
+
+It is possible to build any of the demo maps into a standalone application as follows:
+
+1. Open the project in Unreal Editor.
+1. Navigate to Edit → Project Settings
+1. Project → Description
+   1. Optionally fill in the project description fields
+   1. Select if you want it to “Start in VR” (i.e. for the Semaphore demo)
+1. Project → Maps & Modes
+   1. Set Game Default Map to the demo level you want e.g. “RegressionDemo”
+1. Projects → Packaging
+   1. If you have your Examples/Model data files outside the Content folder (usual) you need to add the relative path to the “Additional Non-Asset Directories To Copy” (Packaging advanced options) for the default location alongside the Content folder, e.g. ../Data.  **NOTE: Don’t use the button to select the path, you need to type relative paths into the text box.**
+1. Projects → Supported Platforms
+   1. Set to the platforms you support, e.g. Windows (64-bit)
+1. Projects → Target Hardware
+   1. Normally this is just Desktop/Console and Maximum Quality, but you may need other settings if, for example, you are targeting mobile/Quest.
+1. Select File → Package Project → Windows (64-bit)
+1. Select a new/previous folder to put the built version in
+1. Wait for the packaging process to complete (some minutes)
+1. If there are any build problems look through the Output Log window
+1. You should now have a standalone build that will run on it’s own
+
+>💡 The build process normally builds all the project and plugin code from scratch using the Shipping configuration so this needs to be known to compile.
 
 ## Packaging
 
