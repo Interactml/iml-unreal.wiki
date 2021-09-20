@@ -130,9 +130,18 @@ There are now scripts for automatically packaging and preparing multiple plugin 
 
 # Design
 
-## Overview
+The process flow for the InteractML system is described by this flow diagram.
 
 [[images/diagrams/Diagram_MachineLearningFlow.png]]
+
+* Live Parameters from the world and user are either:
+   * Recorded directly
+   * Used directly with a running model
+   * Accumulated in batches before being used with a running model
+* Recorded examples are stored in a Training Set for later use
+* Models are trained with a training set
+* Trained models are stored in a model asset for later use
+* A model is run to generate results
 
 ## Storage
 
