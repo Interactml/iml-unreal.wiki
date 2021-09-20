@@ -126,6 +126,8 @@ There are now scripts for automatically packaging and preparing multiple plugin 
 
 >⚠️ It is beyond the scope of this documentation to cover the Marketplace upload process and the specifics of using the InteractML account.
 
+> If you have access, you can refer to the 🔗[InteractML Code Manual](https://docs.google.com/document/d/1dEjTNyOOCj2HiJ_ar4njwmUxdZNKGtIhHjdh3BZbnSQ) on Google Drive for a complete rundown of plugin maintenance and the release process.
+
 # Design
 
 ## Overview
