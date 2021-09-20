@@ -25,7 +25,7 @@ The input parameters passed in as training data and later for running the model 
 
 This is a snapshot of parameters taken at a particular moment in time, like taking a photo of something. The expected outputs are associated with the parameters on a snapshot by snapshot basis.
 
-🔨ADD: Illustration showing photos of a polygraph, and the photos it produces
+[[images/diagrams/Diagram_SingleSampling.png]]
 
 >💡**NOTE:** Even though these are single snapshots, it could be that when running a model you are actually taking a *snapshot every frame tick* to pass to the running model and it would produce a new output every frame (although obviously it may not actually change each frame).
 
@@ -33,7 +33,7 @@ This is a snapshot of parameters taken at a particular moment in time, like taki
 
 This is taking a series or sequence of snapshots and bundling them up into one example, like taking a short video of something moving.  The expected outputs are associated with the complete sequence of parameters all at once.
 
-🔨ADD: Illustration showing videoing of a polygraph, and the graphs it produces
+[[images/diagrams/Diagram_SeriesSampling.png]]
 
 >💡**NOTE:** The series of parmeters would usually be from recording over a period of time, accumulating a snapshot of the values every frame, but this doesn't always have to be the case. For example; perhaps when recording gestures you might want to ignore any time the pen isn't down between strokes of a glyph and not record any values during that time.
 
@@ -41,17 +41,15 @@ This is taking a series or sequence of snapshots and bundling them up into one e
 
 Outputs are recreated by the model as it recognises them in the input parameters according to how it was trained.  This is performed in two different ways: *Discrete* and *Continuous*.
 
+[[images/diagrams/Diagram_DiscreteVsContinuous.png]]
+
 ### Discrete Outputs
 
 This is where *only* the set of expected outputs a model was trained on are produced at the output, no other values are allowed. This means the outputs can be used to directly control things that expect only a certain set of values (e.g. text description strings, on/off states of switches, or triggering a number of predefined actions).
 
-🔨ADD: Illustration of outputs mapping to a table of colours (red/blue)
-
 ### Continuous Outputs
 
 Models can also perform interpolation of output values where they are mapping the input parameters to an 'output space' where the results can move smoothly between values as the inputs change.
-
-🔨ADD: Illustration of outputs mapping to a gradient of colours (blk/red/blue/magenta)
 
 There are a couple of implications of this mode of operation:
 
@@ -71,7 +69,10 @@ There are a couple of implications of this mode of operation:
 
 A Classification model takes single sets of parameters and tries to find the closest match to the examples it was trained on and produces the output it was originally associated with.
 
-🔨ADD: Input data visualisation vs output data visualisation diagram
+* **Training** - Observing how parameters map to output values
+* **Running** - Mapping unfamiliar parameters to suitable discrete output values
+
+[[images/diagrams/Diagram_ClassificationModel.png]]
 
 **Uses** : 
 
@@ -92,7 +93,10 @@ A Classification model takes single sets of parameters and tries to find the clo
 
 A Regression model takes single sets of parameters and tries to find a weighted match to the examples it was trained on and produces a blend between the output values to best correspond to them. This is a like a 'fuzzy' version of the Classification model.
 
-🔨ADD: Input data visualisation vs output data visualisation diagram
+* **Training** - Observing how parameters map to output values
+* **Running** - Mapping unfamiliar parameters to suitable interpolated output values
+
+[[images/diagrams/Diagram_RegressionModel.png]]
 
 Training time is largely affected by the complexity of the output values (i.e. number of simultaneous outputs it's being asked to produce) and not so much by the quantity of examples.
 
@@ -115,7 +119,10 @@ Training time is largely affected by the complexity of the output values (i.e. n
 
 A Dynamic Timewarp (DTW for short) model is like a Classification model but for sequences of values. It takes a recorded series of input parameters and finds the closest match to the examples it was trained on and produces the output it was originally associated with.
 
-🔨ADD: Input data visualisation vs output data visualisation diagram
+* **Training** - Observing how parameter sequences map to output values
+* **Running** - Mapping unfamiliar parameter sequences to suitable discrete output values
+
+[[images/diagrams/Diagram_DynamicTimewarpModel.png]]
 
 Run time is largely affected by the length of the input series (i.e. number of samples) being tested, regardless of the number of examples it was trained on.
 
