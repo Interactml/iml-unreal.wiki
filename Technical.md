@@ -6,9 +6,20 @@ The InteractML plugin is implemented in C++ as a plugin for Unreal Engine. This 
 
 # Development
 
-## Projects
+## Plugin & Projects
+
+Unreal plug-in modules live in a Plugins folder within your Unreal Project, e.g. alongside it’s Content and Config folders. For development the plugin will always need to be part of a project. When shipped, the plugin gets promoted to an Engine Plugin. Typically a plugin is optional on a per-project basis and is added/removed using the Epic Launcher or in the project plugin settings within the Unreal Editor itself. Also, the demo project has been reverted to *Blueprint only* for simplicity and doesn't contain any C++ code itself. This situation has some implications:
+
+1. To use the demo project with the released plugin you will need to *temporarily* delete the development plugin (`Plugins\InteractML` folder).
+1. To use the demo project to develop/maintain the plugin you will need to *temporarily* convert it back to a C++ enabled project (Add Class in editor).
+1. You can't develop the plugin against a version of Unreal Engine that you have the released plugin installed so you will need to *temporarily* remove it or work against a (later) that doesn't have it installed.
+
+🔨TODO: In the future we may split the demo part of the project away from the plugin development part, as a separate repository.
 
 ## Building
+
+You need to build the plugin in the context of a C++ enabled project , you need to 
+
 
 ## Packaging
 
@@ -77,7 +88,7 @@ The task operation is split into three phases:
 2. Run - *The functionality to perform in the background, e.g. train or run the model - this happens on a **background** thread*
 3. Apply - *Results of the run phase are presented back to the source of the task for handling - this happens on the **main** thread*
 
-# Code
+# Code Files
 
 The following are brief descriptions of build and header files in the project, they all have equivalent `.cpp` files for their implementations.
 
