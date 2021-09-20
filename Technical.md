@@ -254,26 +254,72 @@ Editing functionality and display is handled in a separate module and not used d
 
 # Blueprint Nodes
 
+Unreal allows for the creation of custom Blueprint node types. These are used to implement some of the more advanced InteractML nodes.
+
+## Custom Blueprint Nodes
+
+A brief explanation of how custom Blueprint nodes work.
+
+* This is how blueprints operate internally; they are just a load of function calls.
+* The custom code for the node controls how they are composed, what inputs and outputs are connected, and the order they are executed.
+* Custom blueprint nodes can have multiple functions chained together internally to implement their behaviour.
+* This structure is fixed at blueprint compile time and isn’t dynamic at runtime (the custom node doesn’t even exist at runtime, all of a graphs nodes get collapsed down into one big series of function calls and parameter passing).
+* It can however be dynamic at edit time, for example depending on the number of inputs you have, and even if they are connected.
+
+[[images/diagrams/Diagram_UnrealCustomBlueprints.png]]
+
+Below is a breakdown of how some of the custom nodes built for InteractML are put together and operate.
+
 ## Parameter Node
+
+The Parameter Node collects together values of various differing types and adds them to a Parameter Collection structure for the recording and running processes. The node has a dynamic input list that can be added to and removed from. The list of pins drives the internal node generation process. After a function call to obtain a Parameter Collection object, each pin causes a utility function call to add it's own type of value to the collection. These calls are chained together until it is complete. The Parameter Collection is presented at the output for use elsewhere in the graph.
+
+The `InteractMLBlueprintLibrary` class hosts a number of interoperation functions that the nodes use internally (as well as some other utility functions available to the user). The parameter add functions are as follows:
+
+~~~
+void AddIntegerParameter( FInteractMLParameters Parameters, int Value );
+void AddFloatParameter( FInteractMLParameters Parameters, float Value );
+void AddBooleanParameter( FInteractMLParameters Parameters, bool Value );
+void AddVector2Parameter( FInteractMLParameters Parameters, FVector2D Value );
+void AddVector3Parameter( FInteractMLParameters Parameters, FVector Value );
+void AddQuaternionParameter( FInteractMLParameters Parameters, FQuat Value );
+void AddColourParameter( FInteractMLParameters Parameters, FLinearColor Value );
+~~~
 
 [[images/diagrams/Diagram_ParameterCollectionNode.png]]
 
 ## Recording Node
 
+The recording node is largely a wrapper for the main Record function and most of the IO maps directly to the function parameter list.
+
 [[images/diagrams/Diagram_RecordTrainingSetNode.png]]
 
+Points of note:
+
+* The Actor input is configurable, it normally is automatically hooked up to the nodes containing Actor, but can be explicitly provided.
+* The internal graph node unique ID is used to provide operating context for the function call (see Context object above).
+* There are multiple record functions used, selected by the nodes Mode (single/series) configuration property and the type of the Expected Output input (simple/composite type).
+
 ## Training Node
+
+The Train Model node operates in two different ways depending on whether it is configured to operate *synchronously* or *asynchronously*.  Synchronous operation is basically a wrapper for the Train function (like the previous node), but asynchronous operation calls a different function and has some additional logic after it to provide a brief execution path on completion of the training operation.
 
 [[images/diagrams/Diagram_TrainModelNode.png]]
 
 ## Running Node
 
+Like the Training Node, the Run node operates in two modes; synchronous and asynchronous with additional logic for async operation.
+
 [[images/diagrams/Diagram_RunModelNode.png]]
 
 ## External Training Set
 
+A wrapper for the External training set function providing node ID context.
+
 [[images/diagrams/Diagram_ExternalTrainingSetNode.png]]
 
 ## External Model
+
+A wrapper for the External Model function providing node ID context.
 
 [[images/diagrams/Diagram_ExternalModelNode.png]]
