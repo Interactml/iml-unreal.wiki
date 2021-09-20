@@ -105,6 +105,27 @@ It is possible to build any of the demo maps into a standalone application as fo
 
 ## Packaging
 
+### Versions
+
+At release we support multiple unreal engine versions (4.25, 4.26, and 4.27), but for code plugins you need to submit separate builds to the marketplace product page, one for each version. For our build, currently, there are no code changes needed for all versions and so the difference between the builds is largely cosmetic. Only the version in the `.uplugin` file needs to change. The `Tools/build.cmd` file defines the engine versions we support and package for, new versions can be added here. The build scripts inject the engine version number into the `.uplugin` file for each version built as `EngineVersion`.
+
+We also maintain a plugin version number purely for tracking and separating the uploaded files. This is set in the `Tools\build.cmd` file and injected into the `.uplugin` file as `Version` and `VersionName`.
+
+There are now scripts for automatically packaging and preparing multiple plugin versions.
+
+1. Ensure you have an up-to-date branch (usually built from master)
+1. Update the version number in `Tools/build.cmd` if needed (new features/fixes)
+1. Run `Tools/build.cmd` (you can double-click on it)
+1. Wait for it to run through the build checks and packaging process (a few mins)
+1. On success
+   1. The resulting .ZIP files should appear in the Builds folder
+   1. These are the files you will upload and refer to on the Marketplace (see Upload/Link section below)
+1. On failure
+   1. An error message should be visible somewhere in the log
+   1. The script window should remain open until you press a key
+
+>⚠️ It is beyond the scope of this documentation to cover the Marketplace upload process and the specifics of using the InteractML account.
+
 # Design
 
 ## Overview
