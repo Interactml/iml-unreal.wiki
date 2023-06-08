@@ -1,5 +1,9 @@
 # Latest Version
 
+## Version 3 (8/6/23)
+
+* UE5.0 - UE5.2 support fixes
+
 ## Version 2 (17/9/21)
 
 * Dropped Win32 for now so we can more easily support UE5
