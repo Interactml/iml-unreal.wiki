@@ -1,5 +1,9 @@
 # Latest Version
 
+## Version 4 (12/2/24)
+
+* UE5.1 - UE5.3 support fixes
+
 ## Version 3 (8/6/23)
 
 * UE5.0 - UE5.2 support fixes
