@@ -31,6 +31,8 @@ Input parameters are handled internally as an array of numerical values (floats)
 * [[images/ui/Pin_Struct.png]] **Rotation** - rotation information
 * [[images/ui/Pin_Struct.png]] **Colour** - Red, Green, Blue (and alpha) values in floating point form (0.0 to 1.0 for each channel)
 
+>💡The node now supports Arrays of values for added flexibility. All the above types can be collected into an array and plugged into a single input.  NOTE: Changing the quantity of items in an array could invalidate any stored training data, especially if other parameters are collected after the array.
+
 # Collect All The Things!
 
 A Blueprint node called "Collect All The Things!" is provided to capture a set of parameters into the internal numerical form for passing around the node graphs and into recording and running nodes.
