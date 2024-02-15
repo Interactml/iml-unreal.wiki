@@ -2,6 +2,10 @@
 
 ## Version 4 (12/2/24)
 
+* Parameter collection node now supports *arrays* of the available types
+
+## Version 4 (12/2/24)
+
 * UE5.1 - UE5.3 support fixes
 
 ## Version 3 (8/6/23)
