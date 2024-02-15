@@ -47,6 +47,9 @@ The following Parameter types are supported by the New Parameter input pins:
 
 >NOTE: Rotation uses quaternion representation which is better for interpolation than Euler angle representation in general, but you may find converting a direction into a unit vector (2D or 3D) produces better results.
 
+This node also supports Arrays of values. All the above types can be collected into an array and plugged into a single input.
+>NOTE: Changing the quantity of items in an array could invalidate any stored training data, especially if other parameters are collected after the array.
+
 Pins can be added as needed via the **Add Pin +** button on the node and removed by right clicking on the input pin and selecting **Remove parameter**. The type of the pin is set when you first connect to each un-typed [[images/ui/Pin_Wild.png]] **New Parameter** pin.
 
 >See [[Collecting Parameters]] for a more in-depth look at using this node 👉
